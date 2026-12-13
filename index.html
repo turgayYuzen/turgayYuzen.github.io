@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turgay Yüzen — Android Uygulama Stüdyosu</title>
+  <meta name="description" content="Turgay Yüzen tarafından geliştirilen İslami, finans, eğitim, üretkenlik ve ses Android uygulamalarının resmi portföy ve gizlilik politikası sitesi." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">TY</span>
+        <span>Turgay Yüzen Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Uygulamalar</a>
+        <a href="esmalar/">Esmaül Hüsna</a>
+        <a href="privacy-policy.html">Gizlilik Politikası</a>
+        <a href="mailto:turgayyuzen@gmail.com">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <span class="hero-eyebrow">Google Play Geliştirici Vitrini</span>
+        <h1>Turgay Yüzen — Android Uygulamaları</h1>
+        <p>
+          Manevi yaşam, günlük ibadet ve ezber yardımcıları, finansal analiz araçları, eğitim asistanları ve pratik mobil çözümler üreten bağımsız Android uygulama stüdyosu.
+        </p>
+        <div class="hero-actions">
+          <a href="esmalar/" class="btn btn-primary">✨ Esmaül Hüsna Özel Sayfası</a>
+          <a href="privacy-policy.html" class="btn btn-outline">🔒 Gizlilik Politikası</a>
+          <a href="mailto:turgayyuzen@gmail.com" class="btn btn-outline">✉️ turgayyuzen@gmail.com</a>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-box">
+            <strong>24</strong>
+            <span>Yayın &amp; Geliştirme Uygulaması</span>
+          </div>
+          <div class="stat-box">
+            <strong>5 Kategori</strong>
+            <span>Manevi, Finans, Eğitim, Ses, Oyun</span>
+          </div>
+          <div class="stat-box">
+            <strong>Google Drive</strong>
+            <span>Güvenli AppData Bulut Yedekleme</span>
+          </div>
+          <div class="stat-box">
+            <strong>app-ads.txt</strong>
+            <span>Doğrulanmış AdMob Yayıncısı</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-section">
+      <div class="controls-bar">
+        <div class="filter-pills" id="categoryPills">
+          <button class="pill active" data-cat="all">Tümü (24)</button>
+          <button class="pill" data-cat="islami">İslami &amp; Manevi (7)</button>
+          <button class="pill" data-cat="finans">Finans &amp; Borsa (6)</button>
+          <button class="pill" data-cat="egitim">Eğitim &amp; Üretkenlik (3)</button>
+          <button class="pill" data-cat="ses">Zil Sesleri &amp; Ses (4)</button>
+          <button class="pill" data-cat="oyun">Oyun &amp; Güvenlik (4)</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="appSearch" placeholder="Uygulama adı veya paket ara..." />
+        </div>
+      </div>
+    </section>
+
+    <section class="apps-grid" id="appsGrid">
+      <!-- İslami & Manevi -->
+      <article class="app-card featured" data-cat="islami" data-search="esmaul husna esmalar zikir sure ezber istatistik">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">📿</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Esmaül Hüsna — Zikir &amp; Sure Ezber</h2>
+          <div class="app-pkg">com.turga.esmalar</div>
+          <p class="app-desc">99 Esma-ül Hüsna, sesli ve süslü bildirim stüdyosu, namaz sureleri &amp; duaları ayet ayet ezber modu, grafikli zikir istatistikleri ve Google Drive yedekleme.</p>
+        </div>
+        <div class="app-actions">
+          <a href="esmalar/" class="btn btn-primary btn-sm">Detay Sayfası</a>
+          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="huzurda ibadet namaz dua kible">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🕌</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Huzurda</h2>
+          <div class="app-pkg">com.turga.huzurda</div>
+          <p class="app-desc">Günlük ibadet düzeni, manevi huzur ve hatırlatıcı odaklı İslami yaşam uygulaması.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.huzurda" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="namaz takip vakit kaza">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🕰️</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Namaz Takip</h2>
+          <div class="app-pkg">com.turga.namaztakip</div>
+          <p class="app-desc">Günlük beş vakit namaz ve kaza namazı takibini kolaylaştıran sade yardımcı uygulama.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.namaztakip" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="yasin suresi okuma meal">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">📖</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Yasin-i Şerif</h2>
+          <div class="app-pkg">com.turga.yasin</div>
+          <p class="app-desc">Arapça metin, Türkçe okunuş ve mealiyle kolay Yasin Suresi okuma deneyimi.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.yasin" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="ayetel kursi ayet-el kursi dua">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">✨</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Ayet-el Kürsi</h2>
+          <div class="app-pkg">com.turga.ayet_elkrsi</div>
+          <p class="app-desc">Ayet-el Kürsi metni, Türkçe okunuşu, fazileti ve pratik tekrar aracı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.ayet_elkrsi" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="elifba kuran ogrenme harfler">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🔤</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">ElifBa</h2>
+          <div class="app-pkg">com.turga.elifba</div>
+          <p class="app-desc">Kur'an-ı Kerim harflerini ve harekeleri adım adım öğreten etkileşimli ElifBa rehberi.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.elifba" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="islami" data-search="zikir sayac zikirmatik tesbih">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🔢</div>
+            <span class="app-cat">İslami &amp; Manevi</span>
+          </div>
+          <h2 class="app-title">Zikir Sayaç</h2>
+          <div class="app-pkg">com.turga.zikirsayac</div>
+          <p class="app-desc">Titreşimli, hafızalı ve sade tasarımlı dijital tesbih ve zikirmatik.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.zikirsayac" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <!-- Finans & Borsa -->
+      <article class="app-card" data-cat="finans" data-search="borsa mentor hisse analiz bist">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">📈</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Borsa Mentor</h2>
+          <div class="app-pkg">com.turga.borsamentor</div>
+          <p class="app-desc">Borsa ve hisse senedi takipçileri için teknik göstergeler ve analiz rehberi.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.borsamentor" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="finans" data-search="borsa sinyal bul tarama indikatör">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">📡</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Borsa Sinyal Bul</h2>
+          <div class="app-pkg">com.turga.borsasinyalbul</div>
+          <p class="app-desc">Hisse senetleri üzerinde teknik sinyal taraması ve filtreleme sunan borsa aracı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.borsasinyalbul" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="finans" data-search="stock crypto signal scanner hisse kripto">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">💹</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Stock &amp; Crypto Signal Scanner</h2>
+          <div class="app-pkg">com.turga.hab</div>
+          <p class="app-desc">Global hisse ve kripto piyasaları için çoklu zaman dilimli sinyal tarayıcı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.hab" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="finans" data-search="crypto backtester kripto strateji test">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🧪</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Crypto Backtester</h2>
+          <div class="app-pkg">com.turga.cryptobacktest</div>
+          <p class="app-desc">Kripto para al-sat stratejilerini geçmiş veriler üzerinde test eden analiz platformu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.cryptobacktest" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="finans" data-search="best strategy finans backtest">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🎯</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Best Strategy</h2>
+          <div class="app-pkg">com.turga.beststrategy</div>
+          <p class="app-desc">Piyasa stratejilerini karşılaştıran ve performans metriklerini sunan analiz aracı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.beststrategy" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="finans" data-search="pebble budget butce harcama gider">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🪙</div>
+            <span class="app-cat">Finans &amp; Borsa</span>
+          </div>
+          <h2 class="app-title">Pebble Budget</h2>
+          <div class="app-pkg">com.turga.pebbleledger</div>
+          <p class="app-desc">Kişisel gelir, gider ve bütçe planlamasını sadeleştiren finans takip uygulaması.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.pebbleledger" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <!-- Eğitim & Üretkenlik -->
+      <article class="app-card" data-cat="egitim" data-search="mindflow ai not zihin haritasi uretkenlik">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🧠</div>
+            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
+          </div>
+          <h2 class="app-title">MindFlow AI</h2>
+          <div class="app-pkg">com.mindflow.ai</div>
+          <p class="app-desc">Yapay zekâ destekli fikir düzenleme, öğrenme ve üretkenlik asistanı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.mindflow.ai" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="egitim" data-search="sinav kocum yks lgs kpss calisma">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🎓</div>
+            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
+          </div>
+          <h2 class="app-title">Sınav Koçum</h2>
+          <div class="app-pkg">com.mindflow.snavkoum</div>
+          <p class="app-desc">Sınavlara hazırlanan öğrenciler için çalışma planı, deneme takibi ve hedef koçu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.mindflow.snavkoum" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="egitim" data-search="ders planla ogrenci program">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">📚</div>
+            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
+          </div>
+          <h2 class="app-title">Ders Planla</h2>
+          <div class="app-pkg">com.turga.dersplanla</div>
+          <p class="app-desc">Haftalık ders programı, ödev hatırlatmaları ve sınav takvimi düzenleyici.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.dersplanla" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <!-- Zil Sesleri & Ses -->
+      <article class="app-card" data-cat="ses" data-search="turku zil sesleri baglama melodi">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🎵</div>
+            <span class="app-cat">Zil Sesleri &amp; Ses</span>
+          </div>
+          <h2 class="app-title">Türkü Zil Sesleri</h2>
+          <div class="app-pkg">com.turga.turkuzilsesleri</div>
+          <p class="app-desc">Sevilen Anadolu türkülerinden ve bağlama ezgilerinden oluşan zil sesi koleksiyonu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.turkuzilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="ses" data-search="ulkucu zil sesleri mars melodi">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🐺</div>
+            <span class="app-cat">Zil Sesleri &amp; Ses</span>
+          </div>
+          <h2 class="app-title">Ülkücü Zil Sesleri</h2>
+          <div class="app-pkg">com.turga.lkczilsesleri</div>
+          <p class="app-desc">Özel seçilmiş marşlar ve enstrümantal telefon zil sesleri arşivi.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.lkczilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="ses" data-search="classical ringtones klasik muzik zil sesi">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🎻</div>
+            <span class="app-cat">Zil Sesleri &amp; Ses</span>
+          </div>
+          <h2 class="app-title">Classical Ringtones</h2>
+          <div class="app-pkg">com.turga.klasikzilsesleri</div>
+          <p class="app-desc">Seçkin klasik müzik eserlerinden yüksek kaliteli telefon ve alarm zil sesleri.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.klasikzilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="ses" data-search="baby lullabies ninni bebek uyku">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🌙</div>
+            <span class="app-cat">Zil Sesleri &amp; Ses</span>
+          </div>
+          <h2 class="app-title">Baby Lullabies — Bebek Ninnileri</h2>
+          <div class="app-pkg">com.turga.ninni</div>
+          <p class="app-desc">Bebeklerin huzurla uykuya dalması için sakinleştirici ninniler ve beyaz gürültü sesleri.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.ninni" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <!-- Oyun & Güvenlik -->
+      <article class="app-card" data-cat="oyun" data-search="earthquake guard zelzele deprem uyari dudugu">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🛡️</div>
+            <span class="app-cat">Oyun &amp; Güvenlik</span>
+          </div>
+          <h2 class="app-title">Earthquake Guard</h2>
+          <div class="app-pkg">com.turga.zelzele</div>
+          <p class="app-desc">Deprem bilgilendirme, acil durum düdüğü ve güvenlik hazırlık yardımcısı.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.zelzele" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="oyun" data-search="su yolu bulmaca puzzle oyun">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">💧</div>
+            <span class="app-cat">Oyun &amp; Güvenlik</span>
+          </div>
+          <h2 class="app-title">Su Yolu</h2>
+          <div class="app-pkg">com.turga.suyolu</div>
+          <p class="app-desc">Boru hatlarını birleştirerek suyun akışını sağladığınız zekâ ve bulmaca oyunu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.suyolu" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="oyun" data-search="bounce master arcade oyun">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">⚽</div>
+            <span class="app-cat">Oyun &amp; Güvenlik</span>
+          </div>
+          <h2 class="app-title">Bounce Master</h2>
+          <div class="app-pkg">com.turga.bouncemaster</div>
+          <p class="app-desc">Refleks ve zamanlama becerilerinizi test eden hızlı tempolu arcade oyunu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.turga.bouncemaster" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+
+      <article class="app-card" data-cat="oyun" data-search="space rocket 2 uzay roket oyun">
+        <div>
+          <div class="app-top">
+            <div class="app-icon">🚀</div>
+            <span class="app-cat">Oyun &amp; Güvenlik</span>
+          </div>
+          <h2 class="app-title">Space Rocket 2</h2>
+          <div class="app-pkg">com.mindflow.spaceroket2</div>
+          <p class="app-desc">Engelleri aşarak yörüngeye ulaşmaya çalıştığınız uzay uçuş ve refleks oyunu.</p>
+        </div>
+        <div class="app-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.mindflow.spaceroket2" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="empty-state" id="emptyState">Aramanızla eşleşen uygulama bulunamadı.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
+      <div class="footer-links">
+        <a href="esmalar/">Esmaül Hüsna</a>
+        <a href="privacy-policy.html">Gizlilik Politikası</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var activeCat = "all";
+      var pills = document.querySelectorAll("#categoryPills .pill");
+      var searchInput = document.getElementById("appSearch");
+      var cards = document.querySelectorAll("#appsGrid .app-card");
+      var emptyState = document.getElementById("emptyState");
+
+      function applyFilters() {
+        var q = (searchInput.value || "").trim().toLowerCase();
+        var visible = 0;
+        cards.forEach(function (card) {
+          var catMatch = activeCat === "all" || card.getAttribute("data-cat") === activeCat;
+          var haystack = (card.getAttribute("data-search") || "") + " " + card.textContent.toLowerCase();
+          var textMatch = !q || haystack.indexOf(q) !== -1;
+          var show = catMatch && textMatch;
+          card.style.display = show ? "flex" : "none";
+          if (show) visible++;
+        });
+        emptyState.style.display = visible === 0 ? "block" : "none";
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener("click", function () {
+          pills.forEach(function (p) { p.classList.remove("active"); });
+          pill.classList.add("active");
+          activeCat = pill.getAttribute("data-cat");
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener("input", applyFilters);
+    })();
+  </script>
+</body>
+</html>
