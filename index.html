@@ -15,10 +15,12 @@
         <span>Turgay Yüzen Studio</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html" class="active">Uygulamalar</a>
+        <a href="index.html" class="active" data-i18n="nav_apps">Uygulamalar</a>
         <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="privacy/">Gizlilik Politikaları</a>
-        <a href="mailto:turgayyuzen@gmail.com">İletişim</a>
+        <a href="privacy/" data-i18n="nav_privacy">Gizlilik Politikaları</a>
+        <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
       </nav>
     </div>
   </header>
@@ -26,32 +28,32 @@
   <main class="container">
     <section class="hero">
       <div class="hero-card">
-        <span class="hero-eyebrow">Google Play Geliştirici Vitrini</span>
-        <h1>Turgay Yüzen — Android Uygulamaları</h1>
-        <p>
+        <span class="hero-eyebrow" data-i18n="hero_eyebrow">Google Play Geliştirici Vitrini</span>
+        <h1 data-i18n="hero_title">Turgay Yüzen — Android Uygulamaları</h1>
+        <p data-i18n="hero_desc">
           Manevi yaşam, günlük ibadet ve ezber yardımcıları, finansal analiz araçları, eğitim asistanları ve pratik mobil çözümler üreten bağımsız Android uygulama stüdyosu.
         </p>
         <div class="hero-actions">
-          <a href="esmalar/" class="btn btn-primary">✨ Esmaül Hüsna Özel Sayfası</a>
-          <a href="privacy/" class="btn btn-outline">🔒 Gizlilik Politikaları Merkezi</a>
-          <a href="mailto:turgayyuzen@gmail.com" class="btn btn-outline">✉️ turgayyuzen@gmail.com</a>
+          <a href="esmalar/" class="btn btn-primary" data-i18n="btn_esmalar">✨ Esmaül Hüsna Özel Sayfası</a>
+          <a href="privacy/" class="btn btn-outline" data-i18n="btn_privacy">🔒 Gizlilik Politikaları Merkezi</a>
+          <a href="data-deletion.html" class="btn btn-outline" data-i18n="btn_deletion">🗑️ Veri Silme &amp; Destek</a>
         </div>
         <div class="stats-strip">
           <div class="stat-box">
             <strong>34</strong>
-            <span>Yayın &amp; Geliştirme Uygulaması</span>
+            <span data-i18n="stat_apps">Yayın &amp; Geliştirme Uygulaması</span>
           </div>
           <div class="stat-box">
-            <strong>14 Politika</strong>
-            <span>Genel + Uygulama Bazlı Gizlilik</span>
+            <strong data-i18n="stat_policies_val">14 Politika</strong>
+            <span data-i18n="stat_policies">Genel + Uygulama Bazlı Gizlilik</span>
           </div>
           <div class="stat-box">
             <strong>Google Drive</strong>
-            <span>Güvenli AppData Bulut Yedekleme</span>
+            <span data-i18n="stat_drive">Güvenli AppData Bulut Yedekleme</span>
           </div>
           <div class="stat-box">
             <strong>app-ads.txt</strong>
-            <span>Doğrulanmış AdMob Yayıncısı</span>
+            <span data-i18n="stat_admob">Doğrulanmış AdMob Yayıncısı</span>
           </div>
         </div>
       </div>
@@ -60,12 +62,12 @@
     <section class="controls-section">
       <div class="controls-bar">
         <div class="filter-pills" id="categoryPills">
-          <button class="pill active" data-cat="all">Tümü (34)</button>
-          <button class="pill" data-cat="islami">İslami &amp; Manevi (7)</button>
-          <button class="pill" data-cat="finans">Finans &amp; Borsa (8)</button>
-          <button class="pill" data-cat="egitim">Eğitim &amp; Üretkenlik (4)</button>
-          <button class="pill" data-cat="ses">Zil Sesleri &amp; Ses (4)</button>
-          <button class="pill" data-cat="oyun">Oyun &amp; Güvenlik (11)</button>
+          <button class="pill active" data-cat="all" data-i18n="cat_all">Tümü (34)</button>
+          <button class="pill" data-cat="islami" data-i18n="cat_islami">İslami &amp; Manevi (7)</button>
+          <button class="pill" data-cat="finans" data-i18n="cat_finans">Finans &amp; Borsa (8)</button>
+          <button class="pill" data-cat="egitim" data-i18n="cat_egitim">Eğitim &amp; Üretkenlik (4)</button>
+          <button class="pill" data-cat="ses" data-i18n="cat_ses">Zil Sesleri &amp; Ses (4)</button>
+          <button class="pill" data-cat="oyun" data-i18n="cat_oyun">Oyun &amp; Güvenlik (11)</button>
         </div>
         <div class="search-box">
           <input type="search" id="appSearch" placeholder="Uygulama adı veya paket ara..." />
@@ -605,15 +607,16 @@
       </article>
     </section>
 
-    <p class="empty-state" id="emptyState">Aramanızla eşleşen uygulama bulunamadı.</p>
+    <p class="empty-state" id="emptyState" data-i18n="empty_state">Aramanızla eşleşen uygulama bulunamadı.</p>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
+      <div data-i18n="footer_copy">© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
       <div class="footer-links">
         <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="privacy/">Gizlilik Politikaları</a>
+        <a href="privacy/" data-i18n="nav_privacy">Gizlilik Politikaları</a>
+        <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
         <a href="app-ads.txt">app-ads.txt</a>
         <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
       </div>
@@ -627,6 +630,84 @@
       var searchInput = document.getElementById("appSearch");
       var cards = document.querySelectorAll("#appsGrid .app-card");
       var emptyState = document.getElementById("emptyState");
+      var langToggle = document.getElementById("langToggle");
+
+      var i18n = {
+        tr: {
+          nav_apps: "Uygulamalar",
+          nav_privacy: "Gizlilik Politikaları",
+          nav_deletion: "Veri Silme",
+          nav_contact: "İletişim",
+          hero_eyebrow: "Google Play Geliştirici Vitrini",
+          hero_title: "Turgay Yüzen — Android Uygulamaları",
+          hero_desc: "Manevi yaşam, günlük ibadet ve ezber yardımcıları, finansal analiz araçları, eğitim asistanları ve pratik mobil çözümler üreten bağımsız Android uygulama stüdyosu.",
+          btn_esmalar: "✨ Esmaül Hüsna Özel Sayfası",
+          btn_privacy: "🔒 Gizlilik Politikaları Merkezi",
+          btn_deletion: "🗑️ Veri Silme & Destek",
+          stat_apps: "Yayın & Geliştirme Uygulaması",
+          stat_policies_val: "14 Politika",
+          stat_policies: "Genel + Uygulama Bazlı Gizlilik",
+          stat_drive: "Güvenli AppData Bulut Yedekleme",
+          stat_admob: "Doğrulanmış AdMob Yayıncısı",
+          cat_all: "Tümü (34)",
+          cat_islami: "İslami & Manevi (7)",
+          cat_finans: "Finans & Borsa (8)",
+          cat_egitim: "Eğitim & Üretkenlik (4)",
+          cat_ses: "Zil Sesleri & Ses (4)",
+          cat_oyun: "Oyun & Güvenlik (11)",
+          search_ph: "Uygulama adı veya paket ara...",
+          empty_state: "Aramanızla eşleşen uygulama bulunamadı.",
+          footer_copy: "© 2026 Turgay Yüzen — Tüm Hakları Saklıdır."
+        },
+        en: {
+          nav_apps: "Apps",
+          nav_privacy: "Privacy Policies",
+          nav_deletion: "Data Deletion",
+          nav_contact: "Contact",
+          hero_eyebrow: "Google Play Developer Showcase",
+          hero_title: "Turgay Yüzen — Android App Studio",
+          hero_desc: "Independent Android studio building Islamic & spiritual companions, financial & crypto analytics tools, education assistants, sound libraries, and 3D puzzle games.",
+          btn_esmalar: "✨ Esmaul Husna App Page",
+          btn_privacy: "🔒 Privacy Policies Hub",
+          btn_deletion: "🗑️ Data Deletion & Support",
+          stat_apps: "Published & Studio Apps",
+          stat_policies_val: "14 Policies",
+          stat_policies: "General + Per-App Privacy Pages",
+          stat_drive: "Secure AppData Cloud Backup",
+          stat_admob: "Verified AdMob Publisher",
+          cat_all: "All (34)",
+          cat_islami: "Islamic & Spiritual (7)",
+          cat_finans: "Finance & Markets (8)",
+          cat_egitim: "Education & Tools (4)",
+          cat_ses: "Ringtones & Audio (4)",
+          cat_oyun: "Games & Safety (11)",
+          search_ph: "Search app name or package ID...",
+          empty_state: "No applications matched your search.",
+          footer_copy: "© 2026 Turgay Yüzen — All Rights Reserved."
+        }
+      };
+
+      function applyLang(lang) {
+        var dict = i18n[lang] || i18n.tr;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        searchInput.placeholder = dict.search_ph;
+        langToggle.textContent = lang === "tr" ? "EN" : "TR";
+        try { localStorage.setItem("ty_site_lang", lang); } catch (e) {}
+      }
+
+      var savedLang = null;
+      try { savedLang = localStorage.getItem("ty_site_lang"); } catch (e) {}
+      var initialLang = savedLang || ((navigator.language || "tr").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+      applyLang(initialLang);
+
+      langToggle.addEventListener("click", function () {
+        var next = document.documentElement.lang === "tr" ? "en" : "tr";
+        applyLang(next);
+      });
 
       function applyFilters() {
         var q = (searchInput.value || "").trim().toLowerCase();

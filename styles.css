@@ -111,6 +111,21 @@ a:hover {
   text-decoration: none;
 }
 
+.lang-btn {
+  background: rgba(212, 175, 55, 0.14);
+  color: var(--gold-light);
+  border: 1px solid var(--border-gold);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-btn:hover {
+  background: rgba(212, 175, 55, 0.25);
+}
+
 /* Hero Section */
 .hero {
   padding: 52px 0 36px;

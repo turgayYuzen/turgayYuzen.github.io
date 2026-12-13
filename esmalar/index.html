@@ -15,10 +15,12 @@
         <span>Turgay Yüzen Studio</span>
       </a>
       <nav class="nav-links">
-        <a href="../index.html">Tüm Uygulamalar</a>
+        <a href="../index.html" data-i18n="nav_apps">Tüm Uygulamalar</a>
         <a href="./" class="active">Esmaül Hüsna</a>
-        <a href="../privacy-policy.html">Gizlilik Politikası</a>
-        <a href="mailto:turgayyuzen@gmail.com">İletişim</a>
+        <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
+        <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
       </nav>
     </div>
   </header>
@@ -26,36 +28,37 @@
   <main class="container">
     <section class="hero">
       <div class="hero-card">
-        <span class="hero-eyebrow">Öne Çıkan Uygulama • com.turga.esmalar</span>
-        <h1>Esmaül Hüsna — Zikir, Grafik &amp; Sure Ezber</h1>
-        <p>
+        <span class="hero-eyebrow" data-i18n="eyebrow">Öne Çıkan Uygulama • com.turga.esmalar</span>
+        <h1 data-i18n="title">Esmaül Hüsna — Zikir, Grafik &amp; Sure Ezber</h1>
+        <p data-i18n="desc">
           Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.
         </p>
         <div class="hero-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-primary">📲 Google Play'den İndir</a>
-          <a href="../privacy-policy.html" class="btn btn-outline">🔒 Gizlilik Politikası</a>
-          <a href="../index.html" class="btn btn-outline">← Tüm Uygulamalara Dön</a>
+          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_play">📲 Google Play'den İndir</a>
+          <a href="../privacy-policy.html" class="btn btn-outline" data-i18n="btn_priv">🔒 Gizlilik Politikası</a>
+          <a href="../data-deletion.html" class="btn btn-outline" data-i18n="btn_del">🗑️ Veri Silme &amp; Destek</a>
+          <a href="../index.html" class="btn btn-outline" data-i18n="btn_back">← Tüm Uygulamalara Dön</a>
         </div>
       </div>
     </section>
 
-    <h2 class="section-title">Öne Çıkan Özellikler</h2>
+    <h2 class="section-title" data-i18n="features_heading">Öne Çıkan Özellikler</h2>
     <section class="features-grid">
       <article class="feature-card">
-        <h3>📿 99 Esma &amp; Reklamsız Zikirmatik</h3>
-        <p>Gerçekçi tesbih boncuğu animasyonu, kehribar/kuka/su damlası ses efektleri, 33'lü durak titreşimi ve niyete göre Esma filtreleme.</p>
+        <h3 data-i18n="f1_t">📿 99 Esma &amp; Reklamsız Zikirmatik</h3>
+        <p data-i18n="f1_d">Gerçekçi tesbih boncuğu animasyonu, kehribar/kuka/su damlası ses efektleri, 33'lü durak titreşimi ve niyete göre Esma filtreleme.</p>
       </article>
       <article class="feature-card">
-        <h3>📊 Zikir İstatistikleri &amp; Isı Haritası</h3>
-        <p>Son 7 gün, son 30 gün, aylık, yıllık ve özel tarih aralığı grafikleri ile son 12 haftalık günlük zikir ısı haritası.</p>
+        <h3 data-i18n="f2_t">📊 Zikir İstatistikleri &amp; Isı Haritası</h3>
+        <p data-i18n="f2_d">Son 7 gün, son 30 gün, aylık, yıllık ve özel tarih aralığı grafikleri ile son 12 haftalık günlük zikir ısı haritası.</p>
       </article>
       <article class="feature-card">
-        <h3>📖 Namaz Sureleri &amp; Duaları Ezber</h3>
-        <p>Ekran açılış bildirimlerinde seçtiğiniz sureyi ayet ayet gösterir; "Ezberledim, Sıradaki" diyene kadar aynı ayeti tekrar ederek ezberletir.</p>
+        <h3 data-i18n="f3_t">📖 Namaz Sureleri &amp; Duaları Ezber</h3>
+        <p data-i18n="f3_d">Ekran açılış bildirimlerinde seçtiğiniz sureyi ayet ayet gösterir; "Ezberledim, Sıradaki" diyene kadar aynı ayeti tekrar ederek ezberletir.</p>
       </article>
       <article class="feature-card">
-        <h3>☁️ 3 Katmanlı Güvenli Yedekleme</h3>
-        <p>Google Drive gizli uygulama alanı (`drive.appdata`), JSON dosyası dışa/içe aktarma ve Android Otomatik Yedekleme ile telefon değişse bile verileriniz kaybolmaz.</p>
+        <h3 data-i18n="f4_t">☁️ 3 Katmanlı Güvenli Yedekleme</h3>
+        <p data-i18n="f4_d">Google Drive gizli uygulama alanı (drive.appdata), JSON dosyası dışa/içe aktarma ve Android Otomatik Yedekleme ile telefon değişse bile verileriniz kaybolmaz.</p>
       </article>
     </section>
   </main>
@@ -64,11 +67,86 @@
     <div class="container footer-inner">
       <div>© 2026 Turgay Yüzen — Esmaül Hüsna (com.turga.esmalar)</div>
       <div class="footer-links">
-        <a href="../index.html">Ana Sayfa</a>
-        <a href="../privacy-policy.html">Gizlilik Politikası</a>
+        <a href="../index.html" data-i18n="footer_home">Ana Sayfa</a>
+        <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
+        <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
         <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var langToggle = document.getElementById("langToggle");
+      var i18n = {
+        tr: {
+          nav_apps: "Tüm Uygulamalar",
+          nav_privacy: "Gizlilik Politikası",
+          nav_deletion: "Veri Silme",
+          nav_contact: "İletişim",
+          eyebrow: "Öne Çıkan Uygulama • com.turga.esmalar",
+          title: "Esmaül Hüsna — Zikir, Grafik & Sure Ezber",
+          desc: "Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.",
+          btn_play: "📲 Google Play'den İndir",
+          btn_priv: "🔒 Gizlilik Politikası",
+          btn_del: "🗑️ Veri Silme & Destek",
+          btn_back: "← Tüm Uygulamalara Dön",
+          features_heading: "Öne Çıkan Özellikler",
+          f1_t: "📿 99 Esma & Reklamsız Zikirmatik",
+          f1_d: "Gerçekçi tesbih boncuğu animasyonu, kehribar/kuka/su damlası ses efektleri, 33'lü durak titreşimi ve niyete göre Esma filtreleme.",
+          f2_t: "📊 Zikir İstatistikleri & Isı Haritası",
+          f2_d: "Son 7 gün, son 30 gün, aylık, yıllık ve özel tarih aralığı grafikleri ile son 12 haftalık günlük zikir ısı haritası.",
+          f3_t: "📖 Namaz Sureleri & Duaları Ezber",
+          f3_d: "Ekran açılış bildirimlerinde seçtiğiniz sureyi ayet ayet gösterir; \"Ezberledim, Sıradaki\" diyene kadar aynı ayeti tekrar ederek ezberletir.",
+          f4_t: "☁️ 3 Katmanlı Güvenli Yedekleme",
+          f4_d: "Google Drive gizli uygulama alanı (drive.appdata), JSON dosyası dışa/içe aktarma ve Android Otomatik Yedekleme ile telefon değişse bile verileriniz kaybolmaz.",
+          footer_home: "Ana Sayfa"
+        },
+        en: {
+          nav_apps: "All Apps",
+          nav_privacy: "Privacy Policy",
+          nav_deletion: "Data Deletion",
+          nav_contact: "Contact",
+          eyebrow: "Featured App • com.turga.esmalar",
+          title: "Esmaul Husna — Dhikr, Charts & Surah Memorizer",
+          desc: "Explore the 99 Beautiful Names of Allah with meanings, virtues, and prayers; count with an ad-free tasbih counter, track daily/monthly/yearly charts, and memorize prayer surahs verse by verse on screen unlock.",
+          btn_play: "📲 Get on Google Play",
+          btn_priv: "🔒 Privacy Policy",
+          btn_del: "🗑️ Data Deletion & Support",
+          btn_back: "← Back to All Apps",
+          features_heading: "Key Features",
+          f1_t: "📿 99 Names & Ad-Free Tasbih",
+          f1_d: "Realistic tasbih bead animation, amber/wood/water click sounds, 33-bead haptic checkpoints, and intention-based Esma filtering.",
+          f2_t: "📊 Dhikr Statistics & Heatmap",
+          f2_d: "7-day, 30-day, monthly, yearly, and custom date range bar charts plus a 12-week daily consistency heatmap.",
+          f3_t: "📖 Verse-by-Verse Surah Memorizer",
+          f3_d: "Displays your selected prayer surah or dua one verse at a time in unlock notifications until you tap \"Memorized, Next\".",
+          f4_t: "☁️ 3-Way Secure Backup",
+          f4_d: "Keep your dhikr history and progress safe across devices via Google Drive AppData, JSON file export/import, and Android Auto Backup.",
+          footer_home: "Home"
+        }
+      };
+
+      function applyLang(lang) {
+        var dict = i18n[lang] || i18n.tr;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+        langToggle.textContent = lang === "tr" ? "EN" : "TR";
+        try { localStorage.setItem("ty_site_lang", lang); } catch (e) {}
+      }
+
+      var savedLang = null;
+      try { savedLang = localStorage.getItem("ty_site_lang"); } catch (e) {}
+      var initialLang = savedLang || ((navigator.language || "tr").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
+      applyLang(initialLang);
+
+      langToggle.addEventListener("click", function () {
+        applyLang(document.documentElement.lang === "tr" ? "en" : "tr");
+      });
+    })();
+  </script>
 </body>
 </html>
