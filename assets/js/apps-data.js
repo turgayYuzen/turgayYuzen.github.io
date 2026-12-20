@@ -90,7 +90,7 @@ window.TY_APPS = [
     en: { name: "Dhikr Counter", catLabel: "Islamic & Spiritual", desc: "Minimal digital tasbih counter with haptic feedback and persistent session memory.", tags: ["Haptics", "Auto-Save"] }
   },
 
-  // Finans & Borsa (8)
+  // Finans & Borsa (6)
   {
     id: "chargeledger",
     pkg: "com.turga.chargeledger",
@@ -154,18 +154,6 @@ window.TY_APPS = [
     en: { name: "Borsa Mentor", catLabel: "Finance & Markets", desc: "Technical indicator companion and analysis guide for equity and stock market investors.", tags: ["Stocks", "Indicators"] }
   },
   {
-    id: "borsasinyalbul",
-    pkg: "com.turga.borsasinyalbul",
-    cat: "finans",
-    icon: "assets/icons/borsasinyalbul.webp",
-    featured: false,
-    privacyUrl: "privacy-policy.html",
-    playUrl: "https://play.google.com/store/apps/details?id=com.turga.borsasinyalbul",
-    accent: "#10b981",
-    tr: { name: "Borsa Sinyal Bul", catLabel: "Finans & Borsa", desc: "Hisse senetleri üzerinde teknik sinyal taraması ve filtreleme sunan borsa aracı.", tags: ["Sinyal Tarama", "Filtre"] },
-    en: { name: "Stock Signal Finder", catLabel: "Finance & Markets", desc: "Automated technical signal scanner and filtering toolkit for stock market setups.", tags: ["Scanner", "Alerts"] }
-  },
-  {
     id: "hab",
     pkg: "com.turga.hab",
     cat: "finans",
@@ -177,20 +165,8 @@ window.TY_APPS = [
     tr: { name: "Stock & Crypto Signal Scanner", catLabel: "Finans & Borsa", desc: "Global hisse ve kripto piyasaları için çoklu zaman dilimli sinyal tarayıcı.", tags: ["Çoklu Zaman", "Hisse & Kripto"] },
     en: { name: "Stock & Crypto Signal Scanner", catLabel: "Finance & Markets", desc: "Multi-timeframe technical signal scanner across global stocks and cryptocurrency markets.", tags: ["Multi-TF", "Stocks & Crypto"] }
   },
-  {
-    id: "beststrategy",
-    pkg: "com.turga.beststrategy",
-    cat: "finans",
-    icon: "assets/icons/beststrategy.webp",
-    featured: false,
-    privacyUrl: "privacy-policy.html",
-    playUrl: "https://play.google.com/store/apps/details?id=com.turga.beststrategy",
-    accent: "#a78bfa",
-    tr: { name: "Best Strategy", catLabel: "Finans & Borsa", desc: "Piyasa stratejilerini karşılaştıran ve performans metriklerini sunan analiz aracı.", tags: ["Strateji", "Performans"] },
-    en: { name: "Best Strategy", catLabel: "Finance & Markets", desc: "Compare trading strategies side-by-side and inspect risk-adjusted performance metrics.", tags: ["Strategy", "Metrics"] }
-  },
 
-  // Eğitim & Üretkenlik (4)
+  // Sürüş & Araçlar (1)
   {
     id: "velohud",
     pkg: "com.turga.velohud",
@@ -201,44 +177,8 @@ window.TY_APPS = [
     privacyUrl: "privacy/velohud.html",
     playUrl: "https://play.google.com/store/apps/details?id=com.turga.velohud",
     accent: "#38bdf8",
-    tr: { name: "VeloHUD — GPS Hız & Sürüş HUD", catLabel: "Eğitim & Üretkenlik", desc: "Gece sürüşleri için ön cama yansıtmalı (ayna modlu) GPS hız göstergesi, hız limiti uyarıları, yolculuk istatistikleri ve özel kokpit temaları.", tags: ["Ayna HUD", "GPS Hız", "Gece Modu"] },
-    en: { name: "VeloHUD — GPS Speedometer HUD", catLabel: "Education & Tools", desc: "Crystal-clear windshield mirror HUD speedometer with GPS precision, speed limit alerts, trip logs, and customizable cockpit themes.", tags: ["Mirror HUD", "GPS Speed", "Night Mode"] }
-  },
-  {
-    id: "mindflow_ai",
-    pkg: "com.mindflow.ai",
-    cat: "egitim",
-    icon: "assets/icons/mindflow_ai.webp",
-    featured: false,
-    privacyUrl: "privacy-policy.html",
-    playUrl: "https://play.google.com/store/apps/details?id=com.mindflow.ai",
-    accent: "#a78bfa",
-    tr: { name: "MindFlow AI", catLabel: "Eğitim & Üretkenlik", desc: "Yapay zekâ destekli fikir düzenleme, öğrenme ve üretkenlik asistanı.", tags: ["AI Asistan", "Üretkenlik"] },
-    en: { name: "MindFlow AI", catLabel: "Education & Tools", desc: "AI-powered note organization, structured thinking, and personal productivity assistant.", tags: ["AI Assistant", "Productivity"] }
-  },
-  {
-    id: "snavkoum",
-    pkg: "com.mindflow.snavkoum",
-    cat: "egitim",
-    icon: "assets/icons/snavkoum.webp",
-    featured: false,
-    privacyUrl: "privacy-policy.html",
-    playUrl: "https://play.google.com/store/apps/details?id=com.mindflow.snavkoum",
-    accent: "#38bdf8",
-    tr: { name: "Sınav Koçum", catLabel: "Eğitim & Üretkenlik", desc: "Sınavlara hazırlanan öğrenciler için çalışma planı, deneme takibi ve hedef koçu.", tags: ["YKS/LGS/KPSS", "Deneme Takibi"] },
-    en: { name: "Exam Coach (Sınav Koçum)", catLabel: "Education & Tools", desc: "Study planner, mock-exam tracker, and goal coach built for students preparing for major exams.", tags: ["Study Plan", "Progress"] }
-  },
-  {
-    id: "dersplanla",
-    pkg: "com.turga.dersplanla",
-    cat: "egitim",
-    icon: "assets/icons/dersplanla.webp",
-    featured: false,
-    privacyUrl: "privacy-policy.html",
-    playUrl: "https://play.google.com/store/apps/details?id=com.turga.dersplanla",
-    accent: "#2dd4bf",
-    tr: { name: "Ders Planla", catLabel: "Eğitim & Üretkenlik", desc: "Haftalık ders programı, ödev hatırlatmaları ve sınav takvimi düzenleyici.", tags: ["Ders Programı", "Takvim"] },
-    en: { name: "Study Planner (Ders Planla)", catLabel: "Education & Tools", desc: "Weekly class timetable, homework reminders, and exam countdown organizer.", tags: ["Timetable", "Reminders"] }
+    tr: { name: "VeloHUD — GPS Hız & Sürüş HUD", catLabel: "Sürüş & Araçlar", desc: "Gece sürüşleri için ön cama yansıtmalı (ayna modlu) GPS hız göstergesi, hız limiti uyarıları, yolculuk istatistikleri ve özel kokpit temaları.", tags: ["Ayna HUD", "GPS Hız", "Gece Modu"] },
+    en: { name: "VeloHUD — GPS Speedometer HUD", catLabel: "Driving & Tools", desc: "Crystal-clear windshield mirror HUD speedometer with GPS precision, speed limit alerts, trip logs, and customizable cockpit themes.", tags: ["Mirror HUD", "GPS Speed", "Night Mode"] }
   },
 
   // Zil Sesleri & Ses (4)
