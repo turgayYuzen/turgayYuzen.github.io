@@ -1,0 +1,16 @@
+{
+  "name": "Turgay Yüzen Studio",
+  "short_name": "TY Studio",
+  "description": "Independent Android app & 3D game studio by Turgay Yüzen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#060913",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

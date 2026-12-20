@@ -5,196 +5,236 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tüm Uygulamalar Gizlilik Politikaları — Turgay Yüzen Studio</title>
   <meta name="description" content="Turgay Yüzen tarafından yayınlanan tüm Android uygulamalarının uygulama bazlı ve genel gizlilik politikası merkezi." />
+  <link rel="canonical" href="https://turgayyuzen.github.io/privacy/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
 </head>
-<body>
+<body data-base-path="../">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-badge">TY</span>
-        <span>Turgay Yüzen Studio</span>
+        <img src="../favicon.svg" alt="TY Logo" class="brand-svg" width="34" height="34" />
+        <span>Turgay Yüzen <span class="brand-sub">Studio</span></span>
       </a>
-      <nav class="nav-links">
-        <a href="../index.html">Tüm Uygulamalar</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
         <a href="../esmalar/">Esmaül Hüsna</a>
-        <a href="./" class="active">Gizlilik Politikaları</a>
-        <a href="../data-deletion.html">Veri Silme</a>
-        <a href="mailto:turgayyuzen@gmail.com">İletişim</a>
+        <a href="./" class="active" data-i18n="nav_privacy">Gizlilik</a>
+        <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
       </nav>
+      <div class="header-controls">
+        <button class="lang-btn" type="button" aria-label="Switch language">🌐 EN</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
+
+  <nav class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
+    <a href="../esmalar/">Esmaül Hüsna</a>
+    <a href="./" class="active" data-i18n="nav_privacy">Gizlilik</a>
+    <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+    <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
+  </nav>
 
   <main class="container">
     <section class="hero">
       <div class="hero-card">
-        <span class="hero-eyebrow">Gizlilik Merkezi • Play Console</span>
-        <h1>Tüm Uygulamalar Gizlilik Politikaları</h1>
-        <p>
+        <span class="hero-eyebrow" data-i18n="hub_eyebrow">Gizlilik Merkezi • Play Console</span>
+        <h1 data-i18n="hub_title">Tüm Uygulamalar Gizlilik Politikaları</h1>
+        <p data-i18n="hub_desc">
           Aşağıda tüm uygulamalar için genel gizlilik politikası ve özel gizlilik politikası sayfasına sahip 13 uygulamanın doğrudan bağlantıları yer almaktadır. Play Console mağaza girişlerinde ilgili uygulamanın URL'sini doğrudan kullanabilirsiniz.
         </p>
         <div class="hero-actions">
-          <a href="../privacy-policy.html" class="btn btn-primary">🔒 Genel Gizlilik Politikası (Esmaül Hüsna &amp; Diğerleri)</a>
-          <a href="../app-ads.txt" class="btn btn-outline">📄 app-ads.txt (AdMob Doğrulama)</a>
+          <a href="../privacy-policy.html" class="btn btn-primary" data-i18n="hub_btn_general">🔒 Genel Gizlilik Politikası (Esmaül Hüsna &amp; Diğerleri)</a>
+          <a href="../data-deletion.html" class="btn btn-outline" data-i18n="hub_btn_del">🗑️ Veri Silme Rehberi</a>
+          <a href="../app-ads.txt" class="btn btn-ghost">📄 app-ads.txt</a>
         </div>
       </div>
     </section>
 
-    <h2 class="section-title">Uygulama Bazlı Gizlilik Politikası Sayfaları</h2>
-    <section class="apps-grid">
+    <h2 class="section-title" data-i18n="hub_grid_title">Uygulama Bazlı Gizlilik Politikası Sayfaları</h2>
+    <section class="apps-grid" style="padding-bottom:36px">
       <article class="app-card featured">
         <div>
+          <div class="app-top">
+            <img src="../assets/icons/esmalar.webp" alt="Esmaül Hüsna" class="app-icon-img" width="56" height="56" />
+            <span class="app-flagship-tag" data-i18n="badge_featured">Öne Çıkan</span>
+          </div>
           <h3 class="app-title">Esmaül Hüsna — Zikir &amp; Sure Ezber</h3>
           <div class="app-pkg">com.turga.esmalar</div>
-          <p class="app-desc">Google Drive AppData (<code>drive.appdata</code>) ve AdMob açıklamalı resmi politika.</p>
+          <p class="app-desc" data-i18n="esma_note">Google Drive AppData (drive.appdata) ve AdMob açıklamalı resmi politika.</p>
         </div>
         <div class="app-actions">
-          <a href="../privacy-policy.html" class="btn btn-primary btn-sm">Politikayı Aç</a>
+          <a href="../privacy-policy.html" class="btn btn-primary btn-sm" data-i18n="open_policy">Politikayı Aç</a>
         </div>
       </article>
 
       <article class="app-card">
         <div>
-          <h3 class="app-title">Pebble Budget</h3>
-          <div class="app-pkg">com.turga.pebbleledger</div>
-        </div>
-        <div class="app-actions">
-          <a href="pebbleledger.html" class="btn btn-outline btn-sm">privacy/pebbleledger.html</a>
-        </div>
-      </article>
-
-      <article class="app-card">
-        <div>
-          <h3 class="app-title">Yasin-i Şerif</h3>
-          <div class="app-pkg">com.turga.yasin</div>
-        </div>
-        <div class="app-actions">
-          <a href="yasin.html" class="btn btn-outline btn-sm">privacy/yasin.html</a>
-        </div>
-      </article>
-
-      <article class="app-card">
-        <div>
-          <h3 class="app-title">Su Yolu</h3>
-          <div class="app-pkg">com.turga.suyolu</div>
-        </div>
-        <div class="app-actions">
-          <a href="suyolu.html" class="btn btn-outline btn-sm">privacy/suyolu.html</a>
-        </div>
-      </article>
-
-      <article class="app-card">
-        <div>
+          <div class="app-top"><img src="../assets/icons/chargeledger.webp" alt="ChargeLedger" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">ChargeLedger</h3>
           <div class="app-pkg">com.turga.chargeledger</div>
         </div>
-        <div class="app-actions">
-          <a href="chargeledger.html" class="btn btn-outline btn-sm">privacy/chargeledger.html</a>
-        </div>
+        <div class="app-actions"><a href="chargeledger.html" class="btn btn-outline btn-sm">privacy/chargeledger.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/rotapay.webp" alt="RotaPay" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">RotaPay</h3>
           <div class="app-pkg">com.turga.rotapay</div>
         </div>
-        <div class="app-actions">
-          <a href="rotapay.html" class="btn btn-outline btn-sm">privacy/rotapay.html</a>
-        </div>
+        <div class="app-actions"><a href="rotapay.html" class="btn btn-outline btn-sm">privacy/rotapay.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/velohud.webp" alt="VeloHUD" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">VeloHUD</h3>
           <div class="app-pkg">com.turga.velohud</div>
         </div>
-        <div class="app-actions">
-          <a href="velohud.html" class="btn btn-outline btn-sm">privacy/velohud.html</a>
-        </div>
+        <div class="app-actions"><a href="velohud.html" class="btn btn-outline btn-sm">privacy/velohud.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/pebbleledger.webp" alt="Pebble Budget" class="app-icon-img" width="56" height="56" /></div>
+          <h3 class="app-title">Pebble Budget</h3>
+          <div class="app-pkg">com.turga.pebbleledger</div>
+        </div>
+        <div class="app-actions"><a href="pebbleledger.html" class="btn btn-outline btn-sm">privacy/pebbleledger.html</a></div>
+      </article>
+
+      <article class="app-card">
+        <div>
+          <div class="app-top"><img src="../assets/icons/yasin.webp" alt="Yasin-i Şerif" class="app-icon-img" width="56" height="56" /></div>
+          <h3 class="app-title">Yasin-i Şerif</h3>
+          <div class="app-pkg">com.turga.yasin</div>
+        </div>
+        <div class="app-actions"><a href="yasin.html" class="btn btn-outline btn-sm">privacy/yasin.html</a></div>
+      </article>
+
+      <article class="app-card">
+        <div>
+          <div class="app-top"><img src="../assets/icons/suyolu.webp" alt="Su Yolu" class="app-icon-img" width="56" height="56" /></div>
+          <h3 class="app-title">Su Yolu</h3>
+          <div class="app-pkg">com.turga.suyolu</div>
+        </div>
+        <div class="app-actions"><a href="suyolu.html" class="btn btn-outline btn-sm">privacy/suyolu.html</a></div>
+      </article>
+
+      <article class="app-card">
+        <div>
+          <div class="app-top"><img src="../assets/icons/boltvault3d.webp" alt="BoltVault 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">BoltVault 3D</h3>
           <div class="app-pkg">com.turga.boltvault3d</div>
         </div>
-        <div class="app-actions">
-          <a href="boltvault3d.html" class="btn btn-outline btn-sm">privacy/boltvault3d.html</a>
-        </div>
+        <div class="app-actions"><a href="boltvault3d.html" class="btn btn-outline btn-sm">privacy/boltvault3d.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/hexaprismsort.webp" alt="HexaPrism Sort 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">HexaPrism Sort 3D</h3>
           <div class="app-pkg">com.turga.hexaprismsort</div>
         </div>
-        <div class="app-actions">
-          <a href="hexaprismsort3d.html" class="btn btn-outline btn-sm">privacy/hexaprismsort3d.html</a>
-        </div>
+        <div class="app-actions"><a href="hexaprismsort3d.html" class="btn btn-outline btn-sm">privacy/hexaprismsort3d.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/luminapour3d.webp" alt="LuminaPour 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">LuminaPour 3D</h3>
           <div class="app-pkg">com.turga.luminapour3d</div>
         </div>
-        <div class="app-actions">
-          <a href="luminapour3d.html" class="btn btn-outline btn-sm">privacy/luminapour3d.html</a>
-        </div>
+        <div class="app-actions"><a href="luminapour3d.html" class="btn btn-outline btn-sm">privacy/luminapour3d.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/neonblockblast.webp" alt="Neon Block Blast" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">Neon Block Blast</h3>
           <div class="app-pkg">com.turga.neonblockblast</div>
         </div>
-        <div class="app-actions">
-          <a href="neon-block-blast.html" class="btn btn-outline btn-sm">privacy/neon-block-blast.html</a>
-        </div>
+        <div class="app-actions"><a href="neon-block-blast.html" class="btn btn-outline btn-sm">privacy/neon-block-blast.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/novacube3d.webp" alt="NovaCube 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">NovaCube 3D</h3>
           <div class="app-pkg">com.turga.novacube3d</div>
         </div>
-        <div class="app-actions">
-          <a href="novacube3d.html" class="btn btn-outline btn-sm">privacy/novacube3d.html</a>
-        </div>
+        <div class="app-actions"><a href="novacube3d.html" class="btn btn-outline btn-sm">privacy/novacube3d.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/prismgate3d.webp" alt="PrismGate 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">PrismGate 3D</h3>
           <div class="app-pkg">com.turga.prismgate3d</div>
         </div>
-        <div class="app-actions">
-          <a href="prismgate3d.html" class="btn btn-outline btn-sm">privacy/prismgate3d.html</a>
-        </div>
+        <div class="app-actions"><a href="prismgate3d.html" class="btn btn-outline btn-sm">privacy/prismgate3d.html</a></div>
       </article>
 
       <article class="app-card">
         <div>
+          <div class="app-top"><img src="../assets/icons/skystrikedrone.webp" alt="SkyStrike Drone 3D" class="app-icon-img" width="56" height="56" /></div>
           <h3 class="app-title">SkyStrike Drone 3D</h3>
           <div class="app-pkg">com.turga.skystrikedrone</div>
         </div>
-        <div class="app-actions">
-          <a href="skystrikedrone3d.html" class="btn btn-outline btn-sm">privacy/skystrikedrone3d.html</a>
-        </div>
+        <div class="app-actions"><a href="skystrikedrone3d.html" class="btn btn-outline btn-sm">privacy/skystrikedrone3d.html</a></div>
       </article>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
-      <div class="footer-links">
-        <a href="../index.html">Ana Sayfa</a>
-        <a href="../privacy-policy.html">Genel Gizlilik Politikası</a>
-        <a href="../data-deletion.html">Veri Silme</a>
-        <a href="../app-ads.txt">app-ads.txt</a>
-        <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:none">
+        <span data-i18n="footer_copy">© 2026 Turgay Yüzen Studio — Tüm Hakları Saklıdır.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
+          <a href="../privacy-policy.html" data-i18n="footer_general_privacy">Genel Gizlilik Politikası</a>
+          <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+          <a href="../app-ads.txt">app-ads.txt</a>
+          <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+        </div>
       </div>
     </div>
   </footer>
+
+  <script>
+    window.TY_PAGE_I18N = {
+      tr: {
+        hub_eyebrow: "Gizlilik Merkezi • Play Console",
+        hub_title: "Tüm Uygulamalar Gizlilik Politikaları",
+        hub_desc: "Aşağıda tüm uygulamalar için genel gizlilik politikası ve özel gizlilik politikası sayfasına sahip 13 uygulamanın doğrudan bağlantıları yer almaktadır. Play Console mağaza girişlerinde ilgili uygulamanın URL'sini doğrudan kullanabilirsiniz.",
+        hub_btn_general: "🔒 Genel Gizlilik Politikası (Esmaül Hüsna & Diğerleri)",
+        hub_btn_del: "🗑️ Veri Silme Rehberi",
+        hub_grid_title: "Uygulama Bazlı Gizlilik Politikası Sayfaları",
+        esma_note: "Google Drive AppData (drive.appdata) ve AdMob açıklamalı resmi politika.",
+        open_policy: "Politikayı Aç"
+      },
+      en: {
+        hub_eyebrow: "Privacy Hub • Play Console",
+        hub_title: "All App Privacy Policies",
+        hub_desc: "Direct links to our general privacy policy and 13 app-specific privacy documents ready for Google Play Console store listings.",
+        hub_btn_general: "🔒 General Privacy Policy (Esmaul Husna & More)",
+        hub_btn_del: "🗑️ Data Deletion Guide",
+        hub_grid_title: "Per-App Privacy Policy Pages",
+        esma_note: "Official policy covering Google Drive AppData (drive.appdata) and AdMob disclosures.",
+        open_policy: "Open Policy"
+      }
+    };
+  </script>
+  <script src="../assets/js/apps-data.js"></script>
+  <script src="../assets/js/site.js"></script>
 </body>
 </html>

@@ -3,150 +3,194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Esmaül Hüsna — Zikir, İstatistik &amp; Sure Ezber</title>
-  <meta name="description" content="99 Esma-ül Hüsna anlamları, faziletleri, grafikli zikir sayacı, namaz sureleri ayet ayet ezber bildirimleri ve güvenli Google Drive yedekleme." />
+  <title>Esmaül Hüsna — Zikir, Grafik &amp; Sure Ezber | Turgay Yüzen Studio</title>
+  <meta name="description" content="99 Esma-ül Hüsna anlamları, reklamsız tesbih sayacı, namaz sureleri ayet ayet ezber bildirimleri, grafikli istatistikler ve güvenli Google Drive AppData yedekleme." />
+  <link rel="canonical" href="https://turgayyuzen.github.io/esmalar/" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:title" content="Esmaül Hüsna — Zikir, Grafik &amp; Sure Ezber" />
+  <meta property="og:description" content="99 Beautiful Names of Allah, ad-free tasbih counter, verse-by-verse prayer surah memorization, and Google Drive AppData backup." />
+  <meta property="og:image" content="https://turgayyuzen.github.io/assets/screens/esmalar/feature_tr.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
 </head>
-<body>
+<body data-base-path="../">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="../index.html" class="brand">
-        <span class="brand-badge">TY</span>
-        <span>Turgay Yüzen Studio</span>
+        <img src="../favicon.svg" alt="TY Logo" class="brand-svg" width="34" height="34" />
+        <span>Turgay Yüzen <span class="brand-sub">Studio</span></span>
       </a>
-      <nav class="nav-links">
-        <a href="../index.html" data-i18n="nav_apps">Tüm Uygulamalar</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
         <a href="./" class="active">Esmaül Hüsna</a>
-        <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
+        <a href="#walkthrough" data-i18n="nav_features">Özellikler</a>
+        <a href="#video">Video</a>
+        <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik</a>
         <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
-        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
       </nav>
+      <div class="header-controls">
+        <button class="lang-btn" type="button" aria-label="Switch language">🌐 EN</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-card">
-        <span class="hero-eyebrow" data-i18n="eyebrow">Öne Çıkan Uygulama • com.turga.esmalar</span>
-        <h1 data-i18n="title">Esmaül Hüsna — Zikir, Grafik &amp; Sure Ezber</h1>
-        <p data-i18n="desc">
-          Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.
-        </p>
-        <div class="hero-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_play">📲 Google Play'den İndir</a>
-          <a href="../privacy-policy.html" class="btn btn-outline" data-i18n="btn_priv">🔒 Gizlilik Politikası</a>
-          <a href="../data-deletion.html" class="btn btn-outline" data-i18n="btn_del">🗑️ Veri Silme &amp; Destek</a>
-          <a href="../index.html" class="btn btn-outline" data-i18n="btn_back">← Tüm Uygulamalara Dön</a>
+  <nav class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
+    <a href="./" class="active">Esmaül Hüsna</a>
+    <a href="#walkthrough" data-i18n="nav_features">Özellikler</a>
+    <a href="#video">Video</a>
+    <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik</a>
+    <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+  </nav>
+
+  <main>
+    <section class="app-hero">
+      <div class="container">
+        <div class="app-hero-card">
+          <img src="../assets/screens/esmalar/feature_tr.webp" data-src-tr="../assets/screens/esmalar/feature_tr.webp" data-src-en="../assets/screens/esmalar/feature_en.webp" alt="" class="app-hero-bg" aria-hidden="true" />
+          <div class="app-hero-scrim" aria-hidden="true"></div>
+          <div class="app-hero-content">
+            <div>
+              <a href="../index.html" class="btn btn-outline btn-sm" data-i18n="btn_back_home">← Tüm Stüdyoya Dön</a>
+              <div class="app-hero-title-row">
+                <img src="../assets/icons/esmalar.webp" alt="Esmaül Hüsna" class="app-hero-icon" width="84" height="84" />
+                <div>
+                  <h1 data-i18n="app_title">Esmaül Hüsna — Zikir &amp; Sure Ezber</h1>
+                  <div class="app-hero-pkg">com.turga.esmalar</div>
+                </div>
+              </div>
+              <p class="app-hero-desc" data-i18n="app_desc">
+                Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.
+              </p>
+              <div class="app-hero-tags">
+                <span class="tag-chip" data-i18n="tag1">99 Esma-ül Hüsna</span>
+                <span class="tag-chip" data-i18n="tag2">Reklamsız Zikirmatik</span>
+                <span class="tag-chip" data-i18n="tag3">Sure Ezber Modu</span>
+                <span class="tag-chip" data-i18n="tag4">Google Drive AppData</span>
+              </div>
+              <div class="hero-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn-play-badge">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 01-.61-1.44V3.254c0-.56.23-1.07.609-1.44zm11.24 11.24l2.976 2.977-11.09 6.322 8.114-9.299zm4.03-2.164l2.31 1.318c.77.44.77 1.544 0 1.984l-2.31 1.318-3.253-3.254 3.253-3.366zM6.735 1.647l11.09 6.322-2.976 2.977-8.114-9.299z"/></svg>
+                  <span class="play-badge-text"><small data-i18n="get_it_on">Şuradan İndirin:</small><strong>Google Play</strong></span>
+                </a>
+                <a href="../privacy-policy.html" class="btn btn-outline" data-i18n="btn_privacy">Gizlilik</a>
+                <a href="../data-deletion.html" class="btn btn-ghost" data-i18n="nav_deletion">Veri Silme</a>
+              </div>
+            </div>
+            <div class="app-hero-feature-preview">
+              <img src="../assets/screens/esmalar/feature_tr.webp" data-src-tr="../assets/screens/esmalar/feature_tr.webp" data-src-en="../assets/screens/esmalar/feature_en.webp" alt="Esmaül Hüsna Feature Graphic" />
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <h2 class="section-title" data-i18n="features_heading">Öne Çıkan Özellikler</h2>
-    <section class="features-grid">
-      <article class="feature-card">
-        <h3 data-i18n="f1_t">📿 99 Esma &amp; Reklamsız Zikirmatik</h3>
-        <p data-i18n="f1_d">Gerçekçi tesbih boncuğu animasyonu, kehribar/kuka/su damlası ses efektleri, 33'lü durak titreşimi ve niyete göre Esma filtreleme.</p>
-      </article>
-      <article class="feature-card">
-        <h3 data-i18n="f2_t">📊 Zikir İstatistikleri &amp; Isı Haritası</h3>
-        <p data-i18n="f2_d">Son 7 gün, son 30 gün, aylık, yıllık ve özel tarih aralığı grafikleri ile son 12 haftalık günlük zikir ısı haritası.</p>
-      </article>
-      <article class="feature-card">
-        <h3 data-i18n="f3_t">📖 Namaz Sureleri &amp; Duaları Ezber</h3>
-        <p data-i18n="f3_d">Ekran açılış bildirimlerinde seçtiğiniz sureyi ayet ayet gösterir; "Ezberledim, Sıradaki" diyene kadar aynı ayeti tekrar ederek ezberletir.</p>
-      </article>
-      <article class="feature-card">
-        <h3 data-i18n="f4_t">☁️ 3 Katmanlı Güvenli Yedekleme</h3>
-        <p data-i18n="f4_d">Google Drive gizli uygulama alanı (drive.appdata), JSON dosyası dışa/içe aktarma ve Android Otomatik Yedekleme ile telefon değişse bile verileriniz kaybolmaz.</p>
-      </article>
+    <section id="walkthrough" class="scrolly-section" data-scrolly="app" data-app-id="esmalar">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="landing_walkthrough_eyebrow">Kaydırarak Keşfedin</span></span>
+          <h2 data-i18n="landing_walkthrough_title">Adım Adım Özellik Turu</h2>
+          <p data-i18n="landing_walkthrough_desc">Aşağıya kaydırın; sağdaki telefon ekranı her özellikle birlikte canlı olarak değişsin.</p>
+        </div>
+        <div class="scrolly-grid">
+          <div class="scrolly-steps" aria-live="polite"></div>
+          <aside class="scrolly-stage" aria-label="Feature screen preview">
+            <div class="stage-backdrop">
+              <div class="stage-badge"><span class="stage-badge-dot"></span><span class="stage-badge-text">Esmaül Hüsna</span></div>
+              <div class="stage-counter">01 / 05</div>
+              <div class="stage-dots"></div>
+              <div class="phone-3d-wrap">
+                <div class="phone-frame">
+                  <div class="phone-camera-dot"></div>
+                  <div class="phone-screen-viewport"><div class="phone-glass-glare"></div></div>
+                </div>
+              </div>
+              <div class="stage-caption"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section-block">
+      <div class="container">
+        <div class="video-section-card reveal">
+          <div class="section-header" style="margin-bottom:24px">
+            <span class="eyebrow" data-i18n="landing_video_eyebrow">Resmi Tanıtım Videosu</span>
+            <h2 data-i18n="landing_video_title">Uygulamayı Canlı İzleyin</h2>
+          </div>
+          <div class="yt-facade" data-video-tr="ELwcKA9Lnr4" data-video-en="q2BYxj2Y7Q4" data-poster-tr="../assets/screens/esmalar/feature_tr.webp" data-poster-en="../assets/screens/esmalar/feature_en.webp"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="landing_gallery_eyebrow">Ekran Görüntüleri</span>
+          <h2 data-i18n="landing_gallery_title">Tüm Mağaza Görselleri</h2>
+        </div>
+        <div class="gallery-strip reveal">
+          <div class="gallery-shot js-lightbox-shot"><img src="../assets/screens/esmalar/tr/01.webp" data-src-tr="../assets/screens/esmalar/tr/01.webp" data-src-en="../assets/screens/esmalar/en/01.webp" alt="Screen 1" loading="lazy" /></div>
+          <div class="gallery-shot js-lightbox-shot"><img src="../assets/screens/esmalar/tr/02.webp" data-src-tr="../assets/screens/esmalar/tr/02.webp" data-src-en="../assets/screens/esmalar/en/02.webp" alt="Screen 2" loading="lazy" /></div>
+          <div class="gallery-shot js-lightbox-shot"><img src="../assets/screens/esmalar/tr/03.webp" data-src-tr="../assets/screens/esmalar/tr/03.webp" data-src-en="../assets/screens/esmalar/en/03.webp" alt="Screen 3" loading="lazy" /></div>
+          <div class="gallery-shot js-lightbox-shot"><img src="../assets/screens/esmalar/tr/04.webp" data-src-tr="../assets/screens/esmalar/tr/04.webp" data-src-en="../assets/screens/esmalar/en/04.webp" alt="Screen 4" loading="lazy" /></div>
+          <div class="gallery-shot js-lightbox-shot"><img src="../assets/screens/esmalar/tr/05.webp" data-src-tr="../assets/screens/esmalar/tr/05.webp" data-src-en="../assets/screens/esmalar/en/05.webp" alt="Screen 5" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-header reveal"><h2 data-i18n="landing_related_title">Diğer Öne Çıkan Uygulamalar</h2></div>
+        <div class="related-grid reveal" id="relatedFlagships" data-exclude="esmalar"></div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 Turgay Yüzen — Esmaül Hüsna (com.turga.esmalar)</div>
-      <div class="footer-links">
-        <a href="../index.html" data-i18n="footer_home">Ana Sayfa</a>
-        <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik Politikası</a>
-        <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
-        <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:none">
+        <span data-i18n="footer_copy">© 2026 Turgay Yüzen Studio — Tüm Hakları Saklıdır.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <a href="../index.html" data-i18n="nav_home">Ana Sayfa</a>
+          <a href="../privacy-policy.html" data-i18n="nav_privacy">Gizlilik</a>
+          <a href="../data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+          <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+        </div>
       </div>
     </div>
   </footer>
 
+  <div class="modal-backdrop" id="shotLightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="modal-dialog lightbox">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <img id="shotLightboxImg" src="" alt="" />
+    </div>
+  </div>
+
   <script>
-    (function () {
-      var langToggle = document.getElementById("langToggle");
-      var i18n = {
-        tr: {
-          nav_apps: "Tüm Uygulamalar",
-          nav_privacy: "Gizlilik Politikası",
-          nav_deletion: "Veri Silme",
-          nav_contact: "İletişim",
-          eyebrow: "Öne Çıkan Uygulama • com.turga.esmalar",
-          title: "Esmaül Hüsna — Zikir, Grafik & Sure Ezber",
-          desc: "Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.",
-          btn_play: "📲 Google Play'den İndir",
-          btn_priv: "🔒 Gizlilik Politikası",
-          btn_del: "🗑️ Veri Silme & Destek",
-          btn_back: "← Tüm Uygulamalara Dön",
-          features_heading: "Öne Çıkan Özellikler",
-          f1_t: "📿 99 Esma & Reklamsız Zikirmatik",
-          f1_d: "Gerçekçi tesbih boncuğu animasyonu, kehribar/kuka/su damlası ses efektleri, 33'lü durak titreşimi ve niyete göre Esma filtreleme.",
-          f2_t: "📊 Zikir İstatistikleri & Isı Haritası",
-          f2_d: "Son 7 gün, son 30 gün, aylık, yıllık ve özel tarih aralığı grafikleri ile son 12 haftalık günlük zikir ısı haritası.",
-          f3_t: "📖 Namaz Sureleri & Duaları Ezber",
-          f3_d: "Ekran açılış bildirimlerinde seçtiğiniz sureyi ayet ayet gösterir; \"Ezberledim, Sıradaki\" diyene kadar aynı ayeti tekrar ederek ezberletir.",
-          f4_t: "☁️ 3 Katmanlı Güvenli Yedekleme",
-          f4_d: "Google Drive gizli uygulama alanı (drive.appdata), JSON dosyası dışa/içe aktarma ve Android Otomatik Yedekleme ile telefon değişse bile verileriniz kaybolmaz.",
-          footer_home: "Ana Sayfa"
-        },
-        en: {
-          nav_apps: "All Apps",
-          nav_privacy: "Privacy Policy",
-          nav_deletion: "Data Deletion",
-          nav_contact: "Contact",
-          eyebrow: "Featured App • com.turga.esmalar",
-          title: "Esmaul Husna — Dhikr, Charts & Surah Memorizer",
-          desc: "Explore the 99 Beautiful Names of Allah with meanings, virtues, and prayers; count with an ad-free tasbih counter, track daily/monthly/yearly charts, and memorize prayer surahs verse by verse on screen unlock.",
-          btn_play: "📲 Get on Google Play",
-          btn_priv: "🔒 Privacy Policy",
-          btn_del: "🗑️ Data Deletion & Support",
-          btn_back: "← Back to All Apps",
-          features_heading: "Key Features",
-          f1_t: "📿 99 Names & Ad-Free Tasbih",
-          f1_d: "Realistic tasbih bead animation, amber/wood/water click sounds, 33-bead haptic checkpoints, and intention-based Esma filtering.",
-          f2_t: "📊 Dhikr Statistics & Heatmap",
-          f2_d: "7-day, 30-day, monthly, yearly, and custom date range bar charts plus a 12-week daily consistency heatmap.",
-          f3_t: "📖 Verse-by-Verse Surah Memorizer",
-          f3_d: "Displays your selected prayer surah or dua one verse at a time in unlock notifications until you tap \"Memorized, Next\".",
-          f4_t: "☁️ 3-Way Secure Backup",
-          f4_d: "Keep your dhikr history and progress safe across devices via Google Drive AppData, JSON file export/import, and Android Auto Backup.",
-          footer_home: "Home"
-        }
-      };
-
-      function applyLang(lang) {
-        var dict = i18n[lang] || i18n.tr;
-        document.documentElement.lang = lang;
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          var key = el.getAttribute("data-i18n");
-          if (dict[key]) el.textContent = dict[key];
-        });
-        langToggle.textContent = lang === "tr" ? "EN" : "TR";
-        try { localStorage.setItem("ty_site_lang", lang); } catch (e) {}
+    window.TY_PAGE_I18N = {
+      tr: {
+        nav_features: "Özellikler",
+        app_title: "Esmaül Hüsna — Zikir & Sure Ezber",
+        app_desc: "Allah'ın 99 güzel ismini anlamları, ebced değerleri ve özel dualarıyla öğrenin; reklamsız tesbih sayacıyla zikir çekin, günlük/aylık/yıllık grafiklerle ilerlemenizi takip edin ve ekran kilidini açtığınızda ayet ayet namaz surelerini ezberleyin.",
+        tag1: "99 Esma-ül Hüsna", tag2: "Reklamsız Zikirmatik", tag3: "Sure Ezber Modu", tag4: "Google Drive AppData"
+      },
+      en: {
+        nav_features: "Features",
+        app_title: "Esmaul Husna — Dhikr & Surah Memorizer",
+        app_desc: "Explore the 99 Beautiful Names of Allah with meanings, virtues, and prayers; count with an ad-free tasbih counter, track daily/monthly/yearly charts, and memorize prayer surahs verse by verse on screen unlock.",
+        tag1: "99 Names of Allah", tag2: "Ad-Free Tasbih", tag3: "Surah Memorizer", tag4: "Google Drive AppData"
       }
-
-      var savedLang = null;
-      try { savedLang = localStorage.getItem("ty_site_lang"); } catch (e) {}
-      var initialLang = savedLang || ((navigator.language || "tr").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
-      applyLang(initialLang);
-
-      langToggle.addEventListener("click", function () {
-        applyLang(document.documentElement.lang === "tr" ? "en" : "tr");
-      });
-    })();
+    };
   </script>
+  <script src="../assets/js/apps-data.js"></script>
+  <script src="../assets/js/site.js"></script>
 </body>
 </html>

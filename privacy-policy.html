@@ -5,24 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gizlilik Politikası / Privacy Policy — Turgay Yüzen Studio</title>
   <meta name="description" content="Turgay Yüzen tarafından yayınlanan Android uygulamalarının resmi Gizlilik Politikası ve Google Drive AppData veri kullanım açıklaması." />
+  <link rel="canonical" href="https://turgayyuzen.github.io/privacy-policy.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-base-path="">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-badge">TY</span>
-        <span>Turgay Yüzen Studio</span>
+        <img src="favicon.svg" alt="TY Logo" class="brand-svg" width="34" height="34" />
+        <span>Turgay Yüzen <span class="brand-sub">Studio</span></span>
       </a>
-      <nav class="nav-links">
-        <a href="index.html">Tüm Uygulamalar</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" data-i18n="nav_home">Ana Sayfa</a>
         <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="privacy-policy.html" class="active">Gizlilik Politikası</a>
-        <a href="data-deletion.html">Veri Silme</a>
-        <a href="mailto:turgayyuzen@gmail.com">İletişim</a>
+        <a href="privacy/" data-i18n="nav_privacy">Gizlilik</a>
+        <a href="privacy-policy.html" class="active">Genel Politika</a>
+        <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
       </nav>
+      <div class="header-controls">
+        <button class="lang-btn" type="button" aria-label="Switch language">🌐 EN</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
+
+  <nav class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html" data-i18n="nav_home">Ana Sayfa</a>
+    <a href="esmalar/">Esmaül Hüsna</a>
+    <a href="privacy/" data-i18n="nav_privacy">Gizlilik</a>
+    <a href="privacy-policy.html" class="active">Genel Politika</a>
+    <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+    <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
+  </nav>
 
   <main class="container policy-wrap">
     <article class="policy-card">
@@ -80,16 +101,22 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
-      <div class="footer-links">
-        <a href="index.html">Ana Sayfa</a>
-        <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="data-deletion.html">Veri Silme</a>
-        <a href="app-ads.txt">app-ads.txt</a>
-        <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:none">
+        <span data-i18n="footer_copy">© 2026 Turgay Yüzen Studio — Tüm Hakları Saklıdır.</span>
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <a href="index.html" data-i18n="nav_home">Ana Sayfa</a>
+          <a href="esmalar/">Esmaül Hüsna</a>
+          <a href="privacy/" data-i18n="footer_all_privacy">Gizlilik Politikaları Merkezi</a>
+          <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+          <a href="app-ads.txt">app-ads.txt</a>
+          <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+        </div>
       </div>
     </div>
   </footer>
+
+  <script src="assets/js/apps-data.js"></script>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>

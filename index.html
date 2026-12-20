@@ -3,737 +3,590 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Turgay Yüzen — Android Uygulama Stüdyosu</title>
-  <meta name="description" content="Turgay Yüzen tarafından geliştirilen İslami, finans, eğitim, üretkenlik ve ses Android uygulamalarının resmi portföy ve gizlilik politikası sitesi." />
+  <title>Turgay Yüzen Studio — Android Uygulamaları &amp; 3D Oyunlar</title>
+  <meta name="description" content="Turgay Yüzen tarafından geliştirilen gizlilik öncelikli, 18 dile yerelleştirilmiş Android uygulamaları ve 3D bulmaca oyunlarının resmi stüdyo vitrini." />
+  <link rel="canonical" href="https://turgayyuzen.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#060913" />
+
+  <!-- Open Graph / Social Sharing Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://turgayyuzen.github.io/" />
+  <meta property="og:title" content="Turgay Yüzen Studio — Android Apps &amp; 3D Games" />
+  <meta property="og:description" content="34+ Android apps &amp; 3D games focused on privacy-first architecture, offline usability, and global 18-language design." />
+  <meta property="og:image" content="https://turgayyuzen.github.io/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Turgay Yüzen Studio — Android Apps &amp; 3D Games" />
+  <meta name="twitter:description" content="34+ Android apps &amp; 3D games crafted by Turgay Yüzen." />
+  <meta name="twitter:image" content="https://turgayyuzen.github.io/assets/og-banner.png" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Turgay Yüzen Studio",
+        "url": "https://turgayyuzen.github.io/",
+        "logo": "https://turgayyuzen.github.io/favicon.svg",
+        "email": "turgayyuzen@gmail.com",
+        "sameAs": [
+          "https://www.youtube.com/@turgayyuzen",
+          "https://www.youtube.com/@TurgaGamesApps"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Flagship Android Applications",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "MobileApplication", "name": "Esmaül Hüsna", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "url": "https://turgayyuzen.github.io/esmalar/" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "MobileApplication", "name": "ChargeLedger", "operatingSystem": "Android", "applicationCategory": "FinanceApplication", "url": "https://turgayyuzen.github.io/apps/chargeledger/" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "MobileApplication", "name": "RotaPay", "operatingSystem": "Android", "applicationCategory": "BusinessApplication", "url": "https://turgayyuzen.github.io/apps/rotapay/" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "MobileApplication", "name": "VeloHUD", "operatingSystem": "Android", "applicationCategory": "AutoAndVehiclesApplication", "url": "https://turgayyuzen.github.io/apps/velohud/" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "MobileApplication", "name": "BoltVault 3D", "operatingSystem": "Android", "applicationCategory": "GameApplication", "url": "https://turgayyuzen.github.io/apps/boltvault3d/" } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body>
+<body data-base-path="">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-badge">TY</span>
-        <span>Turgay Yüzen Studio</span>
+        <img src="favicon.svg" alt="TY Logo" class="brand-svg" width="34" height="34" />
+        <span>Turgay Yüzen <span class="brand-sub">Studio</span></span>
       </a>
-      <nav class="nav-links">
-        <a href="index.html" class="active" data-i18n="nav_apps">Uygulamalar</a>
-        <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="privacy/" data-i18n="nav_privacy">Gizlilik Politikaları</a>
-        <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
-        <a href="mailto:turgayyuzen@gmail.com" data-i18n="nav_contact">İletişim</a>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#showcase" data-i18n="nav_showcase">Öne Çıkanlar</a>
+        <a href="#apps" data-i18n="nav_apps">Uygulamalar</a>
+        <a href="#studio" data-i18n="nav_studio">Stüdyo</a>
+        <a href="#faq" data-i18n="nav_faq">SSS</a>
+        <a href="privacy/" data-i18n="nav_privacy">Gizlilik</a>
+        <a href="#contact" data-i18n="nav_contact">İletişim</a>
       </nav>
+      <div class="header-controls">
+        <button class="lang-btn" type="button" aria-label="Switch language">🌐 EN</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-card">
-        <span class="hero-eyebrow" data-i18n="hero_eyebrow">Google Play Geliştirici Vitrini</span>
-        <h1 data-i18n="hero_title">Turgay Yüzen — Android Uygulamaları</h1>
-        <p data-i18n="hero_desc">
-          Manevi yaşam, günlük ibadet ve ezber yardımcıları, finansal analiz araçları, eğitim asistanları ve pratik mobil çözümler üreten bağımsız Android uygulama stüdyosu.
-        </p>
-        <div class="hero-actions">
-          <a href="esmalar/" class="btn btn-primary" data-i18n="btn_esmalar">✨ Esmaül Hüsna Özel Sayfası</a>
-          <a href="privacy/" class="btn btn-outline" data-i18n="btn_privacy">🔒 Gizlilik Politikaları Merkezi</a>
-          <a href="data-deletion.html" class="btn btn-outline" data-i18n="btn_deletion">🗑️ Veri Silme &amp; Destek</a>
+  <nav class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#showcase" data-i18n="nav_showcase">Öne Çıkanlar</a>
+    <a href="#apps" data-i18n="nav_apps">Uygulamalar</a>
+    <a href="#studio" data-i18n="nav_studio">Stüdyo</a>
+    <a href="#faq" data-i18n="nav_faq">SSS</a>
+    <a href="privacy/" data-i18n="nav_privacy">Gizlilik</a>
+    <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
+    <a href="#contact" data-i18n="nav_contact">İletişim</a>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero_eyebrow">Google Play Bağımsız Uygulama Stüdyosu</span></span>
+          <h1 class="hero-title" data-i18n-html="hero_title">Günlük yaşamı kolaylaştıran <span class="text-gradient">akıllı Android uygulamaları</span> ve 3D oyunlar.</h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Manevi yaşam yardımcılarından elektrikli araç şarj asistanlarına, kurye kazanç panellerinden dokunsal 3D ASMR oyunlara kadar 34'ten fazla proje — gizlilik öncelikli, çevrimdışı çalışabilir ve 18 dilde.
+          </p>
+          <div class="hero-actions">
+            <a href="#showcase" class="btn btn-primary" data-i18n="hero_cta_primary">✨ Kaydırarak Keşfet</a>
+            <a href="#apps" class="btn btn-outline" data-i18n="hero_cta_secondary">Tüm Uygulamalar (34)</a>
+            <a href="privacy/" class="btn btn-ghost" data-i18n="hero_cta_privacy">🔒 Gizlilik Merkezi</a>
+          </div>
+          <div class="hero-trust-strip">
+            <div class="stat-tile">
+              <strong>34+</strong>
+              <span data-i18n="stat_apps">Yayın &amp; Stüdyo Uygulaması</span>
+            </div>
+            <div class="stat-tile">
+              <strong data-i18n="stat_langs_val">18 Dil</strong>
+              <span data-i18n="stat_langs">Global Mağaza Yerelleştirme</span>
+            </div>
+            <div class="stat-tile">
+              <strong data-i18n="stat_offline_val">Çevrimdışı</strong>
+              <span data-i18n="stat_offline">Hesapsız Yerel Veri Mimarisi</span>
+            </div>
+            <div class="stat-tile">
+              <strong>app-ads.txt</strong>
+              <span data-i18n="stat_admob">Doğrulanmış AdMob Yayıncısı</span>
+            </div>
+          </div>
         </div>
-        <div class="stats-strip">
-          <div class="stat-box">
-            <strong>34</strong>
-            <span data-i18n="stat_apps">Yayın &amp; Geliştirme Uygulaması</span>
-          </div>
-          <div class="stat-box">
-            <strong data-i18n="stat_policies_val">14 Politika</strong>
-            <span data-i18n="stat_policies">Genel + Uygulama Bazlı Gizlilik</span>
-          </div>
-          <div class="stat-box">
-            <strong>Google Drive</strong>
-            <span data-i18n="stat_drive">Güvenli AppData Bulut Yedekleme</span>
-          </div>
-          <div class="stat-box">
-            <strong>app-ads.txt</strong>
-            <span data-i18n="stat_admob">Doğrulanmış AdMob Yayıncısı</span>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-phone-stack">
+            <div class="stack-card left">
+              <img src="assets/screens/chargeledger/tr/01.webp" data-src-tr="assets/screens/chargeledger/tr/01.webp" data-src-en="assets/screens/chargeledger/en/01.webp" alt="ChargeLedger preview" loading="eager" />
+            </div>
+            <div class="stack-card right">
+              <img src="assets/screens/boltvault3d/tr/01.webp" data-src-tr="assets/screens/boltvault3d/tr/01.webp" data-src-en="assets/screens/boltvault3d/en/01.webp" alt="BoltVault 3D preview" loading="eager" />
+            </div>
+            <div class="stack-card center">
+              <img src="assets/screens/esmalar/tr/01.webp" data-src-tr="assets/screens/esmalar/tr/01.webp" data-src-en="assets/screens/esmalar/en/01.webp" alt="Esmaül Hüsna preview" loading="eager" />
+            </div>
+            <div class="hero-float-chip">
+              <span>↓</span>
+              <span data-i18n="hero_scroll_hint">Aşağı kaydırdıkça ekranlar canlı değişir</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="controls-section">
-      <div class="controls-bar">
-        <div class="filter-pills" id="categoryPills">
-          <button class="pill active" data-cat="all" data-i18n="cat_all">Tümü (34)</button>
-          <button class="pill" data-cat="islami" data-i18n="cat_islami">İslami &amp; Manevi (7)</button>
-          <button class="pill" data-cat="finans" data-i18n="cat_finans">Finans &amp; Borsa (8)</button>
-          <button class="pill" data-cat="egitim" data-i18n="cat_egitim">Eğitim &amp; Üretkenlik (4)</button>
-          <button class="pill" data-cat="ses" data-i18n="cat_ses">Zil Sesleri &amp; Ses (4)</button>
-          <button class="pill" data-cat="oyun" data-i18n="cat_oyun">Oyun &amp; Güvenlik (11)</button>
+    <!-- Scroll-Driven Flagship Showcase -->
+    <section id="showcase" class="scrolly-section" data-scrolly="home">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="showcase_eyebrow">Etkileşimli Stüdyo Turu</span></span>
+          <h2 data-i18n="showcase_title">Öne Çıkan 5 Amiral Gemisi</h2>
+          <p data-i18n="showcase_desc">Sayfayı aşağı kaydırın; sağdaki 3D telefon ekranı ve ortam ışığı her uygulamayla birlikte otomatik olarak değişsin. Her bölüm kendi içinde iki farklı canlı ekran arasında geçiş yapar.</p>
         </div>
-        <div class="search-box">
-          <input type="search" id="appSearch" placeholder="Uygulama adı veya paket ara..." />
+
+        <div class="scrolly-grid">
+          <div class="scrolly-steps" aria-live="polite"></div>
+
+          <aside class="scrolly-stage" aria-label="Interactive phone preview">
+            <div class="stage-backdrop">
+              <div class="stage-badge">
+                <span class="stage-badge-dot"></span>
+                <span class="stage-badge-text">Esmaül Hüsna</span>
+              </div>
+              <div class="stage-counter">01 / 05</div>
+              <div class="stage-dots" role="tablist" aria-label="Showcase chapters"></div>
+
+              <div class="phone-3d-wrap">
+                <div class="phone-frame">
+                  <div class="phone-camera-dot"></div>
+                  <div class="phone-screen-viewport">
+                    <div class="phone-glass-glare"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-caption">99 Esma-ül Hüsna &amp; Ezber</div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="apps-grid" id="appsGrid">
-      <!-- İslami & Manevi -->
-      <article class="app-card featured" data-cat="islami" data-search="esmaul husna esmalar zikir sure ezber istatistik">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">📿</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">Esmaül Hüsna — Zikir &amp; Sure Ezber</h2>
-          <div class="app-pkg">com.turga.esmalar</div>
-          <p class="app-desc">99 Esma-ül Hüsna, sesli ve süslü bildirim stüdyosu, namaz sureleri &amp; duaları ayet ayet ezber modu, grafikli zikir istatistikleri ve Google Drive yedekleme.</p>
+    <!-- Complete 34-App Portfolio -->
+    <section id="apps" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="portfolio_eyebrow">Tam Uygulama Kataloğu</span>
+          <h2 data-i18n="portfolio_title">Tüm Android Projeleri (34)</h2>
+          <p data-i18n="portfolio_desc">Kategoriye göre filtreleyin, arama yapın veya herhangi bir kartta hızlı önizleme penceresini açarak detayları inceleyin.</p>
         </div>
-        <div class="app-actions">
-          <a href="esmalar/" class="btn btn-primary btn-sm">Detay Sayfası</a>
-          <a href="privacy-policy.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
 
-      <article class="app-card" data-cat="islami" data-search="huzurda ibadet namaz dua kible">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🕌</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
+        <div class="controls-bar reveal">
+          <div class="filter-pills" id="categoryPills">
+            <button class="pill active" type="button" data-cat="all" data-i18n="cat_all">Tümü (34)</button>
+            <button class="pill" type="button" data-cat="islami" data-i18n="cat_islami">İslami &amp; Manevi (7)</button>
+            <button class="pill" type="button" data-cat="finans" data-i18n="cat_finans">Finans &amp; Borsa (8)</button>
+            <button class="pill" type="button" data-cat="egitim" data-i18n="cat_egitim">Eğitim &amp; Araçlar (4)</button>
+            <button class="pill" type="button" data-cat="ses" data-i18n="cat_ses">Zil Sesleri &amp; Ses (4)</button>
+            <button class="pill" type="button" data-cat="oyun" data-i18n="cat_oyun">Oyun &amp; Güvenlik (11)</button>
           </div>
-          <h2 class="app-title">Huzurda</h2>
-          <div class="app-pkg">com.turga.huzurda</div>
-          <p class="app-desc">Günlük ibadet düzeni, manevi huzur ve hatırlatıcı odaklı İslami yaşam uygulaması.</p>
+          <div class="search-box">
+            <span class="search-box-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="appSearch" data-i18n-placeholder="search_ph" placeholder="Uygulama adı, özellik veya paket ID ara..." />
+          </div>
         </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.huzurda" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
 
-      <article class="app-card" data-cat="islami" data-search="namaz takip vakit kaza">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🕰️</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">Namaz Takip</h2>
-          <div class="app-pkg">com.turga.namaztakip</div>
-          <p class="app-desc">Günlük beş vakit namaz ve kaza namazı takibini kolaylaştıran sade yardımcı uygulama.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.namaztakip" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="islami" data-search="yasin suresi okuma meal">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">📖</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">Yasin-i Şerif</h2>
-          <div class="app-pkg">com.turga.yasin</div>
-          <p class="app-desc">Arapça metin, Türkçe okunuş ve mealiyle kolay Yasin Suresi okuma deneyimi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/yasin.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.yasin" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="islami" data-search="ayetel kursi ayet-el kursi dua">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">✨</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">Ayet-el Kürsi</h2>
-          <div class="app-pkg">com.turga.ayet_elkrsi</div>
-          <p class="app-desc">Ayet-el Kürsi metni, Türkçe okunuşu, fazileti ve pratik tekrar aracı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.ayet_elkrsi" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="islami" data-search="elifba kuran ogrenme harfler">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🔤</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">ElifBa</h2>
-          <div class="app-pkg">com.turga.elifba</div>
-          <p class="app-desc">Kur'an-ı Kerim harflerini ve harekeleri adım adım öğreten etkileşimli ElifBa rehberi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.elifba" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="islami" data-search="zikir sayac zikirmatik tesbih">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🔢</div>
-            <span class="app-cat">İslami &amp; Manevi</span>
-          </div>
-          <h2 class="app-title">Zikir Sayaç</h2>
-          <div class="app-pkg">com.turga.zikirsayac</div>
-          <p class="app-desc">Titreşimli, hafızalı ve sade tasarımlı dijital tesbih ve zikirmatik.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.zikirsayac" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <!-- Finans & Borsa -->
-      <article class="app-card" data-cat="finans" data-search="borsa mentor hisse analiz bist">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">📈</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Borsa Mentor</h2>
-          <div class="app-pkg">com.turga.borsamentor</div>
-          <p class="app-desc">Borsa ve hisse senedi takipçileri için teknik göstergeler ve analiz rehberi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.borsamentor" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="borsa sinyal bul tarama indikatör">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">📡</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Borsa Sinyal Bul</h2>
-          <div class="app-pkg">com.turga.borsasinyalbul</div>
-          <p class="app-desc">Hisse senetleri üzerinde teknik sinyal taraması ve filtreleme sunan borsa aracı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.borsasinyalbul" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="stock crypto signal scanner hisse kripto">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">💹</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Stock &amp; Crypto Signal Scanner</h2>
-          <div class="app-pkg">com.turga.hab</div>
-          <p class="app-desc">Global hisse ve kripto piyasaları için çoklu zaman dilimli sinyal tarayıcı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.hab" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="crypto backtester kripto strateji test">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🧪</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Crypto Backtester</h2>
-          <div class="app-pkg">com.turga.cryptobacktest</div>
-          <p class="app-desc">Kripto para al-sat stratejilerini geçmiş veriler üzerinde test eden analiz platformu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.cryptobacktest" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="best strategy finans backtest">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🎯</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Best Strategy</h2>
-          <div class="app-pkg">com.turga.beststrategy</div>
-          <p class="app-desc">Piyasa stratejilerini karşılaştıran ve performans metriklerini sunan analiz aracı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.beststrategy" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="pebble budget butce harcama gider">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🪙</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">Pebble Budget</h2>
-          <div class="app-pkg">com.turga.pebbleledger</div>
-          <p class="app-desc">Kişisel gelir, gider ve bütçe planlamasını sadeleştiren finans takip uygulaması.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/pebbleledger.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.pebbleledger" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="chargeledger ev sarj elektrikli arac gider">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">⚡</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">ChargeLedger</h2>
-          <div class="app-pkg">com.turga.chargeledger</div>
-          <p class="app-desc">Elektrikli araç şarj maliyetleri, enerji tüketimi ve harcama kayıt takipçisi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/chargeledger.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.chargeledger" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="finans" data-search="rotapay odeme takip kurye kazanc">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">💳</div>
-            <span class="app-cat">Finans &amp; Borsa</span>
-          </div>
-          <h2 class="app-title">RotaPay</h2>
-          <div class="app-pkg">com.turga.rotapay</div>
-          <p class="app-desc">Saha ve rota bazlı gelir, masraf ve ödeme takip uygulaması.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/rotapay.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.rotapay" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <!-- Eğitim & Üretkenlik -->
-      <article class="app-card" data-cat="egitim" data-search="mindflow ai not zihin haritasi uretkenlik">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🧠</div>
-            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
-          </div>
-          <h2 class="app-title">MindFlow AI</h2>
-          <div class="app-pkg">com.mindflow.ai</div>
-          <p class="app-desc">Yapay zekâ destekli fikir düzenleme, öğrenme ve üretkenlik asistanı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.mindflow.ai" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="egitim" data-search="sinav kocum yks lgs kpss calisma">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🎓</div>
-            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
-          </div>
-          <h2 class="app-title">Sınav Koçum</h2>
-          <div class="app-pkg">com.mindflow.snavkoum</div>
-          <p class="app-desc">Sınavlara hazırlanan öğrenciler için çalışma planı, deneme takibi ve hedef koçu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.mindflow.snavkoum" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="egitim" data-search="ders planla ogrenci program">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">📚</div>
-            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
-          </div>
-          <h2 class="app-title">Ders Planla</h2>
-          <div class="app-pkg">com.turga.dersplanla</div>
-          <p class="app-desc">Haftalık ders programı, ödev hatırlatmaları ve sınav takvimi düzenleyici.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.dersplanla" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="egitim" data-search="velohud hiz gostergesi surus hud">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🚘</div>
-            <span class="app-cat">Eğitim &amp; Üretkenlik</span>
-          </div>
-          <h2 class="app-title">VeloHUD</h2>
-          <div class="app-pkg">com.turga.velohud</div>
-          <p class="app-desc">Sürüş ve bisiklet yolculukları için GPS tabanlı dijital HUD hız ve rota göstergesi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/velohud.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.velohud" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <!-- Zil Sesleri & Ses -->
-      <article class="app-card" data-cat="ses" data-search="turku zil sesleri baglama melodi">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🎵</div>
-            <span class="app-cat">Zil Sesleri &amp; Ses</span>
-          </div>
-          <h2 class="app-title">Türkü Zil Sesleri</h2>
-          <div class="app-pkg">com.turga.turkuzilsesleri</div>
-          <p class="app-desc">Sevilen Anadolu türkülerinden ve bağlama ezgilerinden oluşan zil sesi koleksiyonu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.turkuzilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="ses" data-search="ulkucu zil sesleri mars melodi">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🐺</div>
-            <span class="app-cat">Zil Sesleri &amp; Ses</span>
-          </div>
-          <h2 class="app-title">Ülkücü Zil Sesleri</h2>
-          <div class="app-pkg">com.turga.lkczilsesleri</div>
-          <p class="app-desc">Özel seçilmiş marşlar ve enstrümantal telefon zil sesleri arşivi.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.lkczilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="ses" data-search="classical ringtones klasik muzik zil sesi">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🎻</div>
-            <span class="app-cat">Zil Sesleri &amp; Ses</span>
-          </div>
-          <h2 class="app-title">Classical Ringtones</h2>
-          <div class="app-pkg">com.turga.klasikzilsesleri</div>
-          <p class="app-desc">Seçkin klasik müzik eserlerinden yüksek kaliteli telefon ve alarm zil sesleri.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.klasikzilsesleri" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="ses" data-search="baby lullabies ninni bebek uyku">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🌙</div>
-            <span class="app-cat">Zil Sesleri &amp; Ses</span>
-          </div>
-          <h2 class="app-title">Baby Lullabies — Bebek Ninnileri</h2>
-          <div class="app-pkg">com.turga.ninni</div>
-          <p class="app-desc">Bebeklerin huzurla uykuya dalması için sakinleştirici ninniler ve beyaz gürültü sesleri.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.ninni" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <!-- Oyun & Güvenlik -->
-      <article class="app-card" data-cat="oyun" data-search="earthquake guard zelzele deprem uyari dudugu">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🛡️</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">Earthquake Guard</h2>
-          <div class="app-pkg">com.turga.zelzele</div>
-          <p class="app-desc">Deprem bilgilendirme, acil durum düdüğü ve güvenlik hazırlık yardımcısı.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.zelzele" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="su yolu bulmaca puzzle oyun">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">💧</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">Su Yolu</h2>
-          <div class="app-pkg">com.turga.suyolu</div>
-          <p class="app-desc">Boru hatlarını birleştirerek suyun akışını sağladığınız zekâ ve bulmaca oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/suyolu.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.suyolu" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="bounce master arcade oyun">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">⚽</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">Bounce Master</h2>
-          <div class="app-pkg">com.turga.bouncemaster</div>
-          <p class="app-desc">Refleks ve zamanlama becerilerinizi test eden hızlı tempolu arcade oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.turga.bouncemaster" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="space rocket 2 uzay roket oyun">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🚀</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">Space Rocket 2</h2>
-          <div class="app-pkg">com.mindflow.spaceroket2</div>
-          <p class="app-desc">Engelleri aşarak yörüngeye ulaşmaya çalıştığınız uzay uçuş ve refleks oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="https://play.google.com/store/apps/details?id=com.mindflow.spaceroket2" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="boltvault 3d bulmaca vida oyun">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🔩</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">BoltVault 3D</h2>
-          <div class="app-pkg">com.turga.boltvault3d</div>
-          <p class="app-desc">3 boyutlu mekanik vida çözme ve stratejik bulmaca oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/boltvault3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.boltvault3d" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="hexaprism sort 3d siralama bulmaca">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🔷</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">HexaPrism Sort 3D</h2>
-          <div class="app-pkg">com.turga.hexaprismsort</div>
-          <p class="app-desc">Altıgen prizmaları renk ve desenlerine göre birleştiren 3D zekâ oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/hexaprismsort3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.hexaprismsort" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="luminapour 3d sivi siralama bulmaca">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🧪</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">LuminaPour 3D</h2>
-          <div class="app-pkg">com.turga.luminapour3d</div>
-          <p class="app-desc">Işıltılı renkli sıvıları doğru tüplere ayıran rahatlatıcı 3D bulmaca.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/luminapour3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.luminapour3d" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="neon block blast blok patlatma bulmaca">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🟪</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">Neon Block Blast</h2>
-          <div class="app-pkg">com.turga.neonblockblast</div>
-          <p class="app-desc">Neon temalı, kombo tabanlı klasik blok yerleştirme ve patlatma oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/neon-block-blast.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.neonblockblast" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="novacube 3d kup bulmaca">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🧊</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">NovaCube 3D</h2>
-          <div class="app-pkg">com.turga.novacube3d</div>
-          <p class="app-desc">3 boyutlu küp eşleştirme ve uzamsal refleks bulmaca oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/novacube3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.novacube3d" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="prismgate 3d prizma kapi oyun">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🔺</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">PrismGate 3D</h2>
-          <div class="app-pkg">com.turga.prismgate3d</div>
-          <p class="app-desc">Işık ve prizma kapılarından geçerek bölümleri çözdüğünüz 3D arcade oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/prismgate3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.prismgate3d" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
-
-      <article class="app-card" data-cat="oyun" data-search="skystrike drone 3d aksiyon ucak">
-        <div>
-          <div class="app-top">
-            <div class="app-icon">🛸</div>
-            <span class="app-cat">Oyun &amp; Güvenlik</span>
-          </div>
-          <h2 class="app-title">SkyStrike Drone 3D</h2>
-          <div class="app-pkg">com.turga.skystrikedrone</div>
-          <p class="app-desc">Gökyüzü görevleri ve hedef takibi sunan 3D drone aksiyon oyunu.</p>
-        </div>
-        <div class="app-actions">
-          <a href="privacy/skystrikedrone3d.html" class="btn btn-outline btn-sm">Gizlilik</a>
-          <a href="https://play.google.com/store/apps/details?id=com.turga.skystrikedrone" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Google Play</a>
-        </div>
-      </article>
+        <div class="apps-grid" id="appsGrid"></div>
+        <p class="empty-state" id="emptyState" data-i18n="empty_state">Aramanızla eşleşen uygulama bulunamadı.</p>
+      </div>
     </section>
 
-    <p class="empty-state" id="emptyState" data-i18n="empty_state">Aramanızla eşleşen uygulama bulunamadı.</p>
+    <!-- About Studio -->
+    <section id="studio" class="section-block">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow" data-i18n="studio_eyebrow">Stüdyo Yaklaşımı</span>
+          <h2 data-i18n="studio_title">Nasıl Uygulama Geliştiriyoruz?</h2>
+          <p data-i18n="studio_desc">Her uygulama, gereksiz izinlerden arındırılmış, hızlı açılan ve kullanıcı verisini koruyan dört temel mühendislik ilkesiyle tasarlanır.</p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <div class="pillar-icon">🔒</div>
+            <h3 data-i18n="p1_t">Gizlilik &amp; Yerel Veri Önceliği</h3>
+            <p data-i18n="p1_d">Zorunlu üyelik veya sunucu takibi yok. Verileriniz cihazınızda saklanır; bulut yedekleme yalnızca izninizle kendi Google Drive AppData alanınızı kullanır.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">🌍</div>
+            <h3 data-i18n="p2_t">18 Dile Kadar Global Tasarım</h3>
+            <p data-i18n="p2_d">Yeni stüdyo projelerimiz Türkçe ve İngilizce başta olmak üzere Arapça (RTL), Almanca, Fransızca, İspanyolca ve Japonca dahil 18 dilde yayınlanır.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">⚡</div>
+            <h3 data-i18n="p3_t">Hızlı &amp; Çevrimdışı Deneyim</h3>
+            <p data-i18n="p3_d">Gerçek zamanlı OCR fiş tarama, GPS HUD ve 3D fizik motorları dahil kritik özellikler internet bağlantısı olmadan akıcı biçimde çalışır.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">✨</div>
+            <h3 data-i18n="p4_t">Saygılı &amp; Şeffaf Deneyim</h3>
+            <p data-i18n="p4_d">Esmaül Hüsna zikirmatik ekranı tamamen reklamsızdır. Reklam içeren uygulamalarda Avrupa/UK için Google UMP rıza yönetimi ve doğrulanmış app-ads.txt kullanılır.</p>
+          </article>
+        </div>
+
+        <div class="studio-social-row reveal" style="justify-content:center">
+          <a href="https://www.youtube.com/@turgayyuzen" target="_blank" rel="noopener" class="btn btn-outline">▶ YouTube TR (@turgayyuzen)</a>
+          <a href="https://www.youtube.com/@TurgaGamesApps" target="_blank" rel="noopener" class="btn btn-outline">▶ YouTube Global (@TurgaGamesApps)</a>
+          <a href="https://play.google.com/store/apps/details?id=com.turga.esmalar" target="_blank" rel="noopener" class="btn btn-ghost">📲 Google Play Store</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section-block">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow" data-i18n="faq_eyebrow">Sıkça Sorulan Sorular</span>
+          <h2 data-i18n="faq_title">Merak Edilenler</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1_q">Uygulamalarınız kişisel verilerimi sunucularınıza yüklüyor mu?</summary>
+            <div class="faq-body" data-i18n="faq1_a">Hayır. Geliştiriciye ait bir kullanıcı hesabı veya veri sunucumuz bulunmamaktadır. Zikir, şarj, kazanç veya bütçe kayıtlarınız cihazınızda (SQLite / DataStore) saklanır.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2_q">Esmaül Hüsna Google Drive yedeklemesi hangi dosyalara erişir?</summary>
+            <div class="faq-body" data-i18n="faq2_a">Yalnızca Google'ın kısıtlı drive.appdata kapsamı kullanılır. Bu yetki yalnızca uygulamanın kendi gizli yedek dosyasına erişir; kişisel Drive dosyalarınızı veya fotoğraflarınızı kesinlikle göremez.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3_q">Verilerimi tamamen nasıl silebilirim?</summary>
+            <div class="faq-body" data-i18n="faq3_a">Cihazdaki veriler için Ayarlar → Uygulamalar → Depolama → Verileri Temizle adımını kullanabilir veya uygulamayı kaldırabilirsiniz. Google Drive yedeği için adım adım rehberimiz Veri Silme sayfasında yer almaktadır.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4_q">Uygulamalar internet olmadan çalışır mı?</summary>
+            <div class="faq-body" data-i18n="faq4_a">Evet. Esmaül Hüsna, ChargeLedger, RotaPay, VeloHUD, Pebble Budget ve BoltVault 3D başta olmak üzere temel işlevlerin tamamı çevrimdışı çalışacak şekilde geliştirilmiştir.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5_q">Hata bildirimi veya özellik önerisi ne kadar sürede yanıtlanır?</summary>
+            <div class="faq-body" data-i18n="faq5_a">Aşağıdaki destek formundan veya turgayyuzen@gmail.com adresinden iletilen tüm talepler en geç 48 saat içinde yanıtlanır ve yol haritamıza dahil edilir.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq6_q">ChargeLedger'daki fiş OCR tarama fotoğraflarımı nereye gönderir?</summary>
+            <div class="faq-body" data-i18n="faq6_a">Hiçbir yere. OCR işlemi Google Play Services ML Kit ile doğrudan telefonunuzun kendi işlemcisi üzerinde (on-device) gerçekleştirilir.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & Contact Form -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="contact_eyebrow">Destek &amp; Geri Bildirim</span>
+          <h2 data-i18n="contact_title">Bize Ulaşın</h2>
+          <p data-i18n="contact_desc">Uygulama desteği, veri silme talebi, iş birliği veya yeni özellik öneriniz için aşağıdaki formu kullanabilirsiniz.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info-card">
+            <h3 data-i18n="contact_info_title">Doğrudan İletişim Kanalları</h3>
+            <p data-i18n="contact_info_desc">Her mesaj doğrudan geliştiriciye ulaşır ve genellikle 24–48 saat içinde yanıtlanır.</p>
+            <div class="contact-channel-list">
+              <a href="mailto:turgayyuzen@gmail.com" class="contact-channel">
+                <span class="icon">✉️</span>
+                <div>
+                  <small data-i18n="ch_email">E-posta Desteği</small>
+                  <strong>turgayyuzen@gmail.com</strong>
+                </div>
+              </a>
+              <a href="data-deletion.html" class="contact-channel">
+                <span class="icon">🗑️</span>
+                <div>
+                  <small data-i18n="ch_del_lbl">Play Console &amp; GDPR</small>
+                  <strong data-i18n="ch_del_val">Veri Silme Rehberi</strong>
+                </div>
+              </a>
+              <a href="privacy/" class="contact-channel">
+                <span class="icon">🔒</span>
+                <div>
+                  <small data-i18n="ch_priv_lbl">Resmi Belgeler</small>
+                  <strong data-i18n="ch_priv_val">14 Gizlilik Politikası</strong>
+                </div>
+              </a>
+              <a href="app-ads.txt" class="contact-channel">
+                <span class="icon">📄</span>
+                <div>
+                  <small data-i18n="ch_ads_lbl">AdMob Doğrulaması</small>
+                  <strong>app-ads.txt</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="studioContactForm" class="form-grid">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="contactName" data-i18n="lbl_name">Adınız Soyadınız</label>
+                  <input id="contactName" name="name" type="text" required data-i18n-placeholder="ph_name" placeholder="Örn: Ahmet Yılmaz" />
+                </div>
+                <div class="field">
+                  <label for="contactEmail" data-i18n="lbl_email">E-posta Adresiniz</label>
+                  <input id="contactEmail" name="email" type="email" required data-i18n-placeholder="ph_email" placeholder="ornek@mail.com" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="contactApp" data-i18n="lbl_app">İlgili Uygulama</label>
+                  <select id="contactApp" name="app"></select>
+                </div>
+                <div class="field">
+                  <label for="contactTopic" data-i18n="lbl_topic">Konu</label>
+                  <select id="contactTopic" name="topic">
+                    <option value="Support" data-i18n="opt_support">Teknik Destek</option>
+                    <option value="Feature Request" data-i18n="opt_feature">Özellik Önerisi</option>
+                    <option value="Data Deletion" data-i18n="opt_deletion">Veri Silme Talebi</option>
+                    <option value="Business" data-i18n="opt_business">İş Birliği / Basın</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="contactMessage" data-i18n="lbl_msg">Mesajınız</label>
+                <textarea id="contactMessage" name="message" required data-i18n-placeholder="ph_msg" placeholder="Size nasıl yardımcı olabiliriz?"></textarea>
+              </div>
+              <div id="contactFormStatus" class="form-status" role="status"></div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+                <button type="submit" class="btn btn-primary" data-i18n="btn_send">Mesajı Gönder →</button>
+                <a href="mailto:turgayyuzen@gmail.com" class="btn btn-outline btn-sm" data-i18n="btn_mailto">E-posta Uygulamasıyla Aç</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- Multi-Column Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div data-i18n="footer_copy">© 2026 Turgay Yüzen — Tüm Hakları Saklıdır.</div>
-      <div class="footer-links">
-        <a href="esmalar/">Esmaül Hüsna</a>
-        <a href="privacy/" data-i18n="nav_privacy">Gizlilik Politikaları</a>
-        <a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a>
-        <a href="app-ads.txt">app-ads.txt</a>
-        <a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="favicon.svg" alt="TY Logo" class="brand-svg" width="34" height="34" />
+            <span>Turgay Yüzen <span class="brand-sub">Studio</span></span>
+          </a>
+          <p data-i18n="footer_desc">Gizlilik öncelikli, modern ve 18 dile yerelleştirilmiş Android uygulamaları ve 3D bulmaca oyunları üreten bağımsız geliştirici stüdyosu.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_apps">Öne Çıkanlar</h4>
+          <ul>
+            <li><a href="esmalar/">Esmaül Hüsna</a></li>
+            <li><a href="apps/chargeledger/">ChargeLedger</a></li>
+            <li><a href="apps/rotapay/">RotaPay</a></li>
+            <li><a href="apps/velohud/">VeloHUD</a></li>
+            <li><a href="apps/boltvault3d/">BoltVault 3D</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_legal">Yasal &amp; Destek</h4>
+          <ul>
+            <li><a href="privacy/" data-i18n="footer_all_privacy">Gizlilik Politikaları Merkezi</a></li>
+            <li><a href="privacy-policy.html" data-i18n="footer_general_privacy">Genel Gizlilik Politikası</a></li>
+            <li><a href="data-deletion.html" data-i18n="nav_deletion">Veri Silme</a></li>
+            <li><a href="app-ads.txt">app-ads.txt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_col_channels">Kanallar</h4>
+          <ul>
+            <li><a href="https://www.youtube.com/@turgayyuzen" target="_blank" rel="noopener" data-i18n="footer_yt_tr">YouTube Türkçe (@turgayyuzen)</a></li>
+            <li><a href="https://www.youtube.com/@TurgaGamesApps" target="_blank" rel="noopener" data-i18n="footer_yt_en">YouTube Global (@TurgaGamesApps)</a></li>
+            <li><a href="mailto:turgayyuzen@gmail.com">turgayyuzen@gmail.com</a></li>
+            <li><a href="sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer_copy">© 2026 Turgay Yüzen Studio — Tüm Hakları Saklıdır.</span>
+        <span>Built with performance, privacy &amp; care.</span>
       </div>
     </div>
   </footer>
 
+  <!-- Quick-View App Modal -->
+  <div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-label="App details">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Close">×</button>
+      <div id="appModalBody"></div>
+    </div>
+  </div>
+
   <script>
-    (function () {
-      var activeCat = "all";
-      var pills = document.querySelectorAll("#categoryPills .pill");
-      var searchInput = document.getElementById("appSearch");
-      var cards = document.querySelectorAll("#appsGrid .app-card");
-      var emptyState = document.getElementById("emptyState");
-      var langToggle = document.getElementById("langToggle");
-
-      var i18n = {
-        tr: {
-          nav_apps: "Uygulamalar",
-          nav_privacy: "Gizlilik Politikaları",
-          nav_deletion: "Veri Silme",
-          nav_contact: "İletişim",
-          hero_eyebrow: "Google Play Geliştirici Vitrini",
-          hero_title: "Turgay Yüzen — Android Uygulamaları",
-          hero_desc: "Manevi yaşam, günlük ibadet ve ezber yardımcıları, finansal analiz araçları, eğitim asistanları ve pratik mobil çözümler üreten bağımsız Android uygulama stüdyosu.",
-          btn_esmalar: "✨ Esmaül Hüsna Özel Sayfası",
-          btn_privacy: "🔒 Gizlilik Politikaları Merkezi",
-          btn_deletion: "🗑️ Veri Silme & Destek",
-          stat_apps: "Yayın & Geliştirme Uygulaması",
-          stat_policies_val: "14 Politika",
-          stat_policies: "Genel + Uygulama Bazlı Gizlilik",
-          stat_drive: "Güvenli AppData Bulut Yedekleme",
-          stat_admob: "Doğrulanmış AdMob Yayıncısı",
-          cat_all: "Tümü (34)",
-          cat_islami: "İslami & Manevi (7)",
-          cat_finans: "Finans & Borsa (8)",
-          cat_egitim: "Eğitim & Üretkenlik (4)",
-          cat_ses: "Zil Sesleri & Ses (4)",
-          cat_oyun: "Oyun & Güvenlik (11)",
-          search_ph: "Uygulama adı veya paket ara...",
-          empty_state: "Aramanızla eşleşen uygulama bulunamadı.",
-          footer_copy: "© 2026 Turgay Yüzen — Tüm Hakları Saklıdır."
-        },
-        en: {
-          nav_apps: "Apps",
-          nav_privacy: "Privacy Policies",
-          nav_deletion: "Data Deletion",
-          nav_contact: "Contact",
-          hero_eyebrow: "Google Play Developer Showcase",
-          hero_title: "Turgay Yüzen — Android App Studio",
-          hero_desc: "Independent Android studio building Islamic & spiritual companions, financial & crypto analytics tools, education assistants, sound libraries, and 3D puzzle games.",
-          btn_esmalar: "✨ Esmaul Husna App Page",
-          btn_privacy: "🔒 Privacy Policies Hub",
-          btn_deletion: "🗑️ Data Deletion & Support",
-          stat_apps: "Published & Studio Apps",
-          stat_policies_val: "14 Policies",
-          stat_policies: "General + Per-App Privacy Pages",
-          stat_drive: "Secure AppData Cloud Backup",
-          stat_admob: "Verified AdMob Publisher",
-          cat_all: "All (34)",
-          cat_islami: "Islamic & Spiritual (7)",
-          cat_finans: "Finance & Markets (8)",
-          cat_egitim: "Education & Tools (4)",
-          cat_ses: "Ringtones & Audio (4)",
-          cat_oyun: "Games & Safety (11)",
-          search_ph: "Search app name or package ID...",
-          empty_state: "No applications matched your search.",
-          footer_copy: "© 2026 Turgay Yüzen — All Rights Reserved."
-        }
-      };
-
-      function applyLang(lang) {
-        var dict = i18n[lang] || i18n.tr;
-        document.documentElement.lang = lang;
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          var key = el.getAttribute("data-i18n");
-          if (dict[key]) el.textContent = dict[key];
-        });
-        searchInput.placeholder = dict.search_ph;
-        langToggle.textContent = lang === "tr" ? "EN" : "TR";
-        try { localStorage.setItem("ty_site_lang", lang); } catch (e) {}
+    window.TY_PAGE_I18N = {
+      tr: {
+        hero_eyebrow: "Google Play Bağımsız Uygulama Stüdyosu",
+        hero_title: 'Günlük yaşamı kolaylaştıran <span class="text-gradient">akıllı Android uygulamaları</span> ve 3D oyunlar.',
+        hero_desc: "Manevi yaşam yardımcılarından elektrikli araç şarj asistanlarına, kurye kazanç panellerinden dokunsal 3D ASMR oyunlara kadar 34'ten fazla proje — gizlilik öncelikli, çevrimdışı çalışabilir ve 18 dilde.",
+        hero_cta_primary: "✨ Kaydırarak Keşfet",
+        hero_cta_secondary: "Tüm Uygulamalar (34)",
+        hero_cta_privacy: "🔒 Gizlilik Merkezi",
+        stat_apps: "Yayın & Stüdyo Uygulaması",
+        stat_langs_val: "18 Dil",
+        stat_langs: "Global Mağaza Yerelleştirme",
+        stat_offline_val: "Çevrimdışı",
+        stat_offline: "Hesapsız Yerel Veri Mimarisi",
+        stat_admob: "Doğrulanmış AdMob Yayıncısı",
+        hero_scroll_hint: "Aşağı kaydırdıkça ekranlar canlı değişir",
+        showcase_eyebrow: "Etkileşimli Stüdyo Turu",
+        showcase_title: "Öne Çıkan 5 Amiral Gemisi",
+        showcase_desc: "Sayfayı aşağı kaydırın; sağdaki 3D telefon ekranı ve ortam ışığı her uygulamayla birlikte otomatik olarak değişsin. Her bölüm kendi içinde iki farklı canlı ekran arasında geçiş yapar.",
+        portfolio_eyebrow: "Tam Uygulama Kataloğu",
+        portfolio_title: "Tüm Android Projeleri (34)",
+        portfolio_desc: "Kategoriye göre filtreleyin, arama yapın veya herhangi bir kartta hızlı önizleme penceresini açarak detayları inceleyin.",
+        studio_eyebrow: "Stüdyo Yaklaşımı",
+        studio_title: "Nasıl Uygulama Geliştiriyoruz?",
+        studio_desc: "Her uygulama, gereksiz izinlerden arındırılmış, hızlı açılan ve kullanıcı verisini koruyan dört temel mühendislik ilkesiyle tasarlanır.",
+        p1_t: "Gizlilik & Yerel Veri Önceliği",
+        p1_d: "Zorunlu üyelik veya sunucu takibi yok. Verileriniz cihazınızda saklanır; bulut yedekleme yalnızca izninizle kendi Google Drive AppData alanınızı kullanır.",
+        p2_t: "18 Dile Kadar Global Tasarım",
+        p2_d: "Yeni stüdyo projelerimiz Türkçe ve İngilizce başta olmak üzere Arapça (RTL), Almanca, Fransızca, İspanyolca ve Japonca dahil 18 dilde yayınlanır.",
+        p3_t: "Hızlı & Çevrimdışı Deneyim",
+        p3_d: "Gerçek zamanlı OCR fiş tarama, GPS HUD ve 3D fizik motorları dahil kritik özellikler internet bağlantısı olmadan akıcı biçimde çalışır.",
+        p4_t: "Saygılı & Şeffaf Deneyim",
+        p4_d: "Esmaül Hüsna zikirmatik ekranı tamamen reklamsızdır. Reklam içeren uygulamalarda Avrupa/UK için Google UMP rıza yönetimi ve doğrulanmış app-ads.txt kullanılır.",
+        faq_eyebrow: "Sıkça Sorulan Sorular",
+        faq_title: "Merak Edilenler",
+        faq1_q: "Uygulamalarınız kişisel verilerimi sunucularınıza yüklüyor mu?",
+        faq1_a: "Hayır. Geliştiriciye ait bir kullanıcı hesabı veya veri sunucumuz bulunmamaktadır. Zikir, şarj, kazanç veya bütçe kayıtlarınız cihazınızda (SQLite / DataStore) saklanır.",
+        faq2_q: "Esmaül Hüsna Google Drive yedeklemesi hangi dosyalara erişir?",
+        faq2_a: "Yalnızca Google'ın kısıtlı drive.appdata kapsamı kullanılır. Bu yetki yalnızca uygulamanın kendi gizli yedek dosyasına erişir; kişisel Drive dosyalarınızı veya fotoğraflarınızı kesinlikle göremez.",
+        faq3_q: "Verilerimi tamamen nasıl silebilirim?",
+        faq3_a: "Cihazdaki veriler için Ayarlar → Uygulamalar → Depolama → Verileri Temizle adımını kullanabilir veya uygulamayı kaldırabilirsiniz. Google Drive yedeği için adım adım rehberimiz Veri Silme sayfasında yer almaktadır.",
+        faq4_q: "Uygulamalar internet olmadan çalışır mı?",
+        faq4_a: "Evet. Esmaül Hüsna, ChargeLedger, RotaPay, VeloHUD, Pebble Budget ve BoltVault 3D başta olmak üzere temel işlevlerin tamamı çevrimdışı çalışacak şekilde geliştirilmiştir.",
+        faq5_q: "Hata bildirimi veya özellik önerisi ne kadar sürede yanıtlanır?",
+        faq5_a: "Aşağıdaki destek formundan veya turgayyuzen@gmail.com adresinden iletilen tüm talepler en geç 48 saat içinde yanıtlanır ve yol haritamıza dahil edilir.",
+        faq6_q: "ChargeLedger'daki fiş OCR tarama fotoğraflarımı nereye gönderir?",
+        faq6_a: "Hiçbir yere. OCR işlemi Google Play Services ML Kit ile doğrudan telefonunuzun kendi işlemcisi üzerinde (on-device) gerçekleştirilir.",
+        contact_eyebrow: "Destek & Geri Bildirim",
+        contact_title: "Bize Ulaşın",
+        contact_desc: "Uygulama desteği, veri silme talebi, iş birliği veya yeni özellik öneriniz için aşağıdaki formu kullanabilirsiniz.",
+        contact_info_title: "Doğrudan İletişim Kanalları",
+        contact_info_desc: "Her mesaj doğrudan geliştiriciye ulaşır ve genellikle 24–48 saat içinde yanıtlanır.",
+        ch_email: "E-posta Desteği",
+        ch_del_lbl: "Play Console & GDPR",
+        ch_del_val: "Veri Silme Rehberi",
+        ch_priv_lbl: "Resmi Belgeler",
+        ch_priv_val: "14 Gizlilik Politikası",
+        ch_ads_lbl: "AdMob Doğrulaması",
+        lbl_name: "Adınız Soyadınız",
+        ph_name: "Örn: Ahmet Yılmaz",
+        lbl_email: "E-posta Adresiniz",
+        ph_email: "ornek@mail.com",
+        lbl_app: "İlgili Uygulama",
+        lbl_topic: "Konu",
+        opt_support: "Teknik Destek",
+        opt_feature: "Özellik Önerisi",
+        opt_deletion: "Veri Silme Talebi",
+        opt_business: "İş Birliği / Basın",
+        lbl_msg: "Mesajınız",
+        ph_msg: "Size nasıl yardımcı olabiliriz?",
+        btn_send: "Mesajı Gönder →",
+        btn_mailto: "E-posta Uygulamasıyla Aç"
+      },
+      en: {
+        hero_eyebrow: "Independent Google Play App Studio",
+        hero_title: 'Thoughtful <span class="text-gradient">Android apps &amp; 3D games</span> built for everyday clarity.',
+        hero_desc: "From spiritual companions and EV charging timers to courier profit trackers and tactile 3D ASMR puzzles — 34+ projects engineered privacy-first, offline-ready, and localized in up to 18 languages.",
+        hero_cta_primary: "✨ Explore Interactive Tour",
+        hero_cta_secondary: "Browse All Apps (34)",
+        hero_cta_privacy: "🔒 Privacy Hub",
+        stat_apps: "Published & Studio Apps",
+        stat_langs_val: "18 Langs",
+        stat_langs: "Global Store Localization",
+        stat_offline_val: "Offline-First",
+        stat_offline: "Account-Free Local Storage",
+        stat_admob: "Verified AdMob Publisher",
+        hero_scroll_hint: "Scroll down to watch screens morph live",
+        showcase_eyebrow: "Interactive Scroll Tour",
+        showcase_title: "5 Flagship Experiences",
+        showcase_desc: "Scroll through the studio chapters below — the sticky 3D phone stage and ambient halo smoothly morph across live screenshots as you move.",
+        portfolio_eyebrow: "Complete App Catalog",
+        portfolio_title: "All Android Projects (34)",
+        portfolio_desc: "Filter by category, search by feature or package ID, or tap Preview on any card to inspect full details.",
+        studio_eyebrow: "Engineering Philosophy",
+        studio_title: "How We Build Apps",
+        studio_desc: "Every project follows four disciplined principles: minimal permissions, instant local speed, global accessibility, and transparent privacy.",
+        p1_t: "Privacy & Local-First Data",
+        p1_d: "No mandatory sign-ups or hidden tracking servers. Your records live locally on your device, with optional backups strictly in your private Google Drive AppData folder.",
+        p2_t: "Global 18-Language Craft",
+        p2_d: "Our flagship releases are localized into up to 18 languages including English, Turkish, Arabic (RTL), German, French, Spanish, and Japanese.",
+        p3_t: "Fast & Offline-Ready",
+        p3_d: "On-device receipt OCR, GPS HUD projection, and 3D physics puzzles work seamlessly even with zero mobile data connection.",
+        p4_t: "Respectful & Transparent",
+        p4_d: "Esmaul Husna's tasbih counter is 100% ad-free. Ad-supported titles implement Google UMP consent for EEA/UK and verified app-ads.txt.",
+        faq_eyebrow: "Frequently Asked Questions",
+        faq_title: "Good to Know",
+        faq1_q: "Do your apps upload personal data to developer servers?",
+        faq1_a: "No. We do not operate user accounts or personal data servers. Your logs, settings, and progress stay locally on your device inside SQLite / DataStore.",
+        faq2_q: "Which files does Esmaul Husna's Google Drive backup access?",
+        faq2_a: "It uses only Google's restricted drive.appdata scope, which can only read and write its own hidden backup file — never your personal Drive documents or photos.",
+        faq3_q: "How can I permanently delete my data?",
+        faq3_a: "Go to Android Settings → Apps → Storage → Clear Data, or uninstall the app. Step-by-step Google Drive AppData removal instructions are on our Data Deletion page.",
+        faq4_q: "Do the apps work offline?",
+        faq4_a: "Yes. Core features across Esmaul Husna, ChargeLedger, RotaPay, VeloHUD, Pebble Budget, and BoltVault 3D run completely offline.",
+        faq5_q: "How fast do you respond to support or feature requests?",
+        faq5_a: "Every message sent through the form below or to turgayyuzen@gmail.com reaches the developer directly and receives a reply within 48 hours.",
+        faq6_q: "Where does ChargeLedger's receipt OCR send my photos?",
+        faq6_a: "Nowhere. Receipt recognition runs completely on-device via Google Play Services ML Kit.",
+        contact_eyebrow: "Support & Feedback",
+        contact_title: "Get in Touch",
+        contact_desc: "Need app support, want to request data deletion, or have a feature idea? Drop a message directly below.",
+        contact_info_title: "Direct Contact Channels",
+        contact_info_desc: "Messages go straight to the developer — typical reply time is 24–48 hours.",
+        ch_email: "Email Support",
+        ch_del_lbl: "Play Console & GDPR",
+        ch_del_val: "Data Deletion Guide",
+        ch_priv_lbl: "Official Docs",
+        ch_priv_val: "14 Privacy Policies",
+        ch_ads_lbl: "AdMob Verification",
+        lbl_name: "Your Name",
+        ph_name: "e.g., Alex Morgan",
+        lbl_email: "Email Address",
+        ph_email: "you@example.com",
+        lbl_app: "App",
+        lbl_topic: "Topic",
+        opt_support: "Technical Support",
+        opt_feature: "Feature Request",
+        opt_deletion: "Data Deletion Request",
+        opt_business: "Business / Press",
+        lbl_msg: "Message",
+        ph_msg: "How can we help?",
+        btn_send: "Send Message →",
+        btn_mailto: "Open Email App"
       }
-
-      var savedLang = null;
-      try { savedLang = localStorage.getItem("ty_site_lang"); } catch (e) {}
-      var initialLang = savedLang || ((navigator.language || "tr").toLowerCase().indexOf("tr") === 0 ? "tr" : "en");
-      applyLang(initialLang);
-
-      langToggle.addEventListener("click", function () {
-        var next = document.documentElement.lang === "tr" ? "en" : "tr";
-        applyLang(next);
-      });
-
-      function applyFilters() {
-        var q = (searchInput.value || "").trim().toLowerCase();
-        var visible = 0;
-        cards.forEach(function (card) {
-          var catMatch = activeCat === "all" || card.getAttribute("data-cat") === activeCat;
-          var haystack = (card.getAttribute("data-search") || "") + " " + card.textContent.toLowerCase();
-          var textMatch = !q || haystack.indexOf(q) !== -1;
-          var show = catMatch && textMatch;
-          card.style.display = show ? "flex" : "none";
-          if (show) visible++;
-        });
-        emptyState.style.display = visible === 0 ? "block" : "none";
-      }
-
-      pills.forEach(function (pill) {
-        pill.addEventListener("click", function () {
-          pills.forEach(function (p) { p.classList.remove("active"); });
-          pill.classList.add("active");
-          activeCat = pill.getAttribute("data-cat");
-          applyFilters();
-        });
-      });
-
-      searchInput.addEventListener("input", applyFilters);
-    })();
+    };
   </script>
+  <script src="assets/js/apps-data.js"></script>
+  <script src="assets/js/site.js"></script>
 </body>
 </html>
