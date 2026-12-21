@@ -333,7 +333,8 @@
             img.alt = loc.name + " — " + app.homeCaption[currentLang][sIdx];
             img.setAttribute("data-src-tr", asset("assets/screens/" + id + "/tr/0" + screenNum + ".webp"));
             img.setAttribute("data-src-en", asset("assets/screens/" + id + "/en/0" + screenNum + ".webp"));
-            img.loading = idx === 0 && sIdx === 0 ? "eager" : "lazy";
+            img.loading = "eager";
+            img.decoding = "async";
             viewport.prepend(img);
             slides.push({
               stepIdx: idx,
@@ -345,6 +346,15 @@
               accent2: app.accent2,
               accentHex: app.accentHex
             });
+          });
+
+          step.addEventListener("click", function (e) {
+            if (e.target.closest("a, button")) return;
+            activeStep = idx;
+            activeSub = 0;
+            manualSubLock = -1;
+            renderStage();
+            step.scrollIntoView({ behavior: "smooth", block: "center" });
           });
 
           var dot = document.createElement("button");
@@ -403,7 +413,8 @@
           img.alt = copy.title;
           img.setAttribute("data-src-tr", asset("assets/screens/" + appId + "/tr/0" + st.img + ".webp"));
           img.setAttribute("data-src-en", asset("assets/screens/" + appId + "/en/0" + st.img + ".webp"));
-          img.loading = idx === 0 ? "eager" : "lazy";
+          img.loading = "eager";
+          img.decoding = "async";
           viewport.prepend(img);
           slides.push({
             stepIdx: idx,
@@ -414,6 +425,14 @@
             accent1: app.accent1,
             accent2: app.accent2,
             accentHex: app.accentHex
+          });
+
+          el.addEventListener("click", function (e) {
+            if (e.target.closest("a, button")) return;
+            activeStep = idx;
+            activeSub = 0;
+            renderStage();
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
           });
 
           var dot = document.createElement("button");
@@ -463,24 +482,49 @@
       }
 
       function onScrollUpdate() {
+        if (!stepEls.length) return;
         var winH = window.innerHeight || 800;
         var isMobile = window.innerWidth <= 960;
-        var anchorY = isMobile ? winH * 0.66 : winH * 0.5;
-        var bestIdx = 0;
+        var stageRect = stage.getBoundingClientRect();
+
+        // Reading band strictly BELOW the sticky phone on mobile,
+        // and aligned horizontally with the sticky phone stage on desktop.
+        var zoneTop = isMobile ? Math.max(0, stageRect.bottom) : Math.max(0, stageRect.top);
+        var zoneBot = isMobile ? winH : Math.min(winH, stageRect.bottom);
+        if (zoneBot <= zoneTop) {
+          zoneTop = isMobile ? winH * 0.5 : 0;
+          zoneBot = winH;
+        }
+        var zoneMid = (zoneTop + zoneBot) / 2;
+
+        var bestIdx = -1;
+        var bestOverlap = 0;
         var bestDist = Infinity;
-        var bestProgress = 0;
+        var bestRect = null;
 
         stepEls.forEach(function (el, idx) {
           var rect = el.getBoundingClientRect();
+          var overlap = Math.max(0, Math.min(rect.bottom, zoneBot) - Math.max(rect.top, zoneTop));
           var center = rect.top + rect.height / 2;
-          var dist = Math.abs(center - anchorY);
-          if (dist < bestDist) {
+          var dist = Math.abs(center - zoneMid);
+
+          if (overlap > bestOverlap + 1 || (Math.abs(overlap - bestOverlap) <= 1 && overlap > 0 && dist < bestDist)) {
+            bestOverlap = overlap;
             bestDist = dist;
             bestIdx = idx;
-            var rawP = (anchorY - rect.top) / Math.max(1, rect.height);
-            bestProgress = Math.max(0, Math.min(1, rawP));
+            bestRect = rect;
           }
         });
+
+        // If scrolled completely above or below the showcase section, clamp cleanly
+        if (bestIdx === -1) {
+          var firstRect = stepEls[0].getBoundingClientRect();
+          bestIdx = firstRect.top >= zoneBot ? 0 : stepEls.length - 1;
+          bestRect = stepEls[bestIdx].getBoundingClientRect();
+        }
+
+        var rawP = (zoneMid - bestRect.top) / Math.max(1, bestRect.height);
+        var bestProgress = Math.max(0, Math.min(1, rawP));
 
         var changed = false;
         if (bestIdx !== activeStep) {
@@ -520,7 +564,7 @@
       renderStage();
 
       var ticking = false;
-      window.addEventListener("scroll", function () {
+      function scheduleUpdate() {
         if (!ticking) {
           ticking = true;
           requestAnimationFrame(function () {
@@ -528,13 +572,16 @@
             onScrollUpdate();
           });
         }
-      }, { passive: true });
+      }
+      window.addEventListener("scroll", scheduleUpdate, { passive: true });
+      window.addEventListener("resize", scheduleUpdate, { passive: true });
       onScrollUpdate();
 
       window.addEventListener("ty:langchange", function () {
         if (mode === "home") buildHomeShowcase();
         else buildAppShowcase(section.getAttribute("data-app-id"));
         renderStage();
+        onScrollUpdate();
       });
     });
   }
